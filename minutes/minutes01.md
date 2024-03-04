@@ -13,7 +13,7 @@ Absent without Apologies: —
 Chair: No roles Decided
 Minutes: Vicente Feliu
 
-## 1. AGENDA
+## AGENDA
 
 1. Meet and Chat
 2. Plan weekly meeting
@@ -21,15 +21,15 @@ Minutes: Vicente Feliu
 4. Go over the project requirements
 5. Plan of action for next week
 
-### 2. Review of Minutes of Last Meeting
+## 1. Review of Minutes of Last Meeting
 
 Not applicable due to being the first meeting
 
-### 3. Review of Actions from Previous Meetings
+## 2. Review of Actions from Previous Meetings
 
 - Updates on the status of actions assigned during the previous meetings.
 
-### 4. Discussion of Progress
+## 3. Discussion of Progress
 
 - First we discussed about when to have our regular weekly meetings
 - We decided that we will have our regular meetings on Wednesday from 15:00 to 17:00 and Sundays from 15:00 to 17:00
@@ -41,11 +41,11 @@ Not applicable due to being the first meeting
 - Then we discussed about the action arising from the meeting 
 
 
-### 5. Risks and Issues
+## 4. Risks and Issues
 
 - No risks nor Issues
 
-### 6. Actions Arising
+## 5. Actions Arising
 
 - Gantt Chart
 - Minutes
@@ -64,11 +64,11 @@ Not applicable due to being the first meeting
 - Questioner
 - Scores.pdf
 
-### 7. Any Other Business (AOB)
+## 6. Any Other Business (AOB)
 
 - No other business
 
-### 8. Date and Time of Next Meeting
+## 7. Date and Time of Next Meeting
  
 Date: Wednesday 14th February 2024
 Time: 15:00
