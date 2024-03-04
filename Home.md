@@ -28,8 +28,8 @@ Get a glimpse of our project's workflow and current status with our interactive 
 
 Our project is organised into sprints, each with its own set of goals and deliverables. This section provides quick access to the documentation for each sprint.
 
-- [ ] [Sprint 1](sprint-1)
-- [ ] [Sprint 2](sprint-2)
+- [Sprint 1](sprint-1)
+- [Sprint 2](sprint-2)
 
 ## TODO User Documentation
 
