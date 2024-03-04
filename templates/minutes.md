@@ -1,4 +1,4 @@
-# Minutes of Group Meeting
+# TEMPLATE Minutes of Group Meeting
 
 **COMP2913 Software Engineering Project**
 

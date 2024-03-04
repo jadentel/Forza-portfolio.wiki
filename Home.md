@@ -15,7 +15,7 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 Get a glimpse of our project's workflow and current status with our interactive Project Board/Kanban Chart. Track progress and see what's next on our roadmap.
 
-- [View Project Board/Kanban Chart](link-to-your-project-board)
+- [View Project Board/Kanban Chart](project-board.md)
 
 ## User Documentation
 
