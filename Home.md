@@ -21,7 +21,7 @@ Get a glimpse of our project's workflow and current status with our interactive 
 
 Whether you're a new user or need a refresher, our user documentation has everything you need to know about using our project.
 
-- [Getting Started](link-to-getting-started)
+- [Getting Started](./docs/user-docs#getting-started)
 - [User Guide](link-to-user-guide)
 - [FAQs](link-to-faqs)
 
@@ -29,9 +29,8 @@ Whether you're a new user or need a refresher, our user documentation has everyt
 
 For those interested in the technical underpinnings of our project, this section dives deep into the architecture, codebase, and technologies powering our project.
 
-- [Technical Overview](link-to-technical-overview)
-- [API Documentation](link-to-api-documentation)
-- [Code Conventions](link-to-code-conventions)
+- [Technical Overview](./docs/technical-docs#technical-overview)
+- [API Documentation](./docs/technical-docs#api-documentation)
 
 ## UI Designs
 
