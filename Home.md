@@ -14,7 +14,9 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Task List
 - [ ] Write the wiki for the first sprint
-- [ ] Pass the minutes of docs to the wiki [Meeting Minutes](#meeting-minutes)
+	- [ ] Add links to the minutes of the first sprint
+	- [ ] Add links to the UI desings
+- [x] Pass the minutes of docs to the wiki
 - [ ] Add the UI designs to the wiki
 - [ ] Add the belbin analysis to the wiki 
 
