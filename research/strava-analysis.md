@@ -28,9 +28,15 @@ Based on our analysis of the Strava app, we identified the following requirement
 
 
 # User Interface Analysis
-We analysed the user interface of the Strava app to understand its design and usability. We found the following key points:
+We analysed the user interface of the Strava app to understand its design and usability. 
 
-- *Clean and Simple*: The app has a clean and simple design, with a focus on the key features of activity tracking and social interaction.
+## Colors
+The strava app uses a type of orange as its primary color. This color is used for the app's logo and for highlighting important elements in the app.
+
+## Structure
+The app has a dashboard where the user can see posts from other users, their own fitness goals and data on their own social statistics.
+![Strava Dashboard](strava.jpg)
+
 
 ## References
 - [Strava](https://www.strava.com/)
