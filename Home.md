@@ -3,8 +3,9 @@
 Welcome to the official wiki, your comprehensive guide to understanding and navigating the project. Here, you'll find all the essential documentation, from design details and technical specifications to user guides and testing evidence.
 
 ## Sprints
-- Completed   [Sprint 1](sprint-1)
-- In-Progress [Sprint 2](sprint-1)
+We have divided our project's development into sprints here are links to the summary of each of the sprints:
+
+- [Sprint 1](sprint-1)
 
 ## Quick Links
 
