@@ -38,7 +38,7 @@ Based on these observations, we were then able to establish our application's pu
 
 From further research, we also discovered the GPX file format being used to establish our application's routes, and furthermore decided to implement in the second sprint.
 
-- [GPX Analysis]()
+- [GPX Analysis](gpx-analysis)
 
 # Risks and Issues
 
