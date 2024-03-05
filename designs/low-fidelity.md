@@ -3,13 +3,13 @@ We produced 5 designs for our app for many pages and components.
 
 ## Dashboards
 These are the dashboards that we designed
-![dashboard-modern](dashboard-modern.png)
-![dashboard-simple](dashboard-simple.png)
+[[/designs/low-fidelity-designs/lf-dashboard-simple.png]]
+[[/designs/low-fidelity-designs/lf-dashboard-modern.png]]
 
 ## Other components
 ### User Statistics
-![User-stats](./low-fidelity-designs/User-stats.png)
+[[/designs/low-fidelity-designs/lf-user-stats.png]]
 ### Landing Page
-![Landing-Page](Landing-Page.png)
+[[/designs/low-fidelity-designs/lf-landing-page.png]]
 ### Payment Plans
-![Payment-Plans](Payment-Plans.png)
+[[/designs/low-fidelity-designs/lf-payment-plans.png]]
