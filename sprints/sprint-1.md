@@ -1,11 +1,11 @@
 # Sprint 1 
 
-# Minutes
+## Minutes
 
 - [minutes01](minutes01)
 - [minutes02](minutes02)
 
-# Intro
+## Intro
 
 During the first sprint of the project, our goal was to establish the role of each member of the group. We applied a Belbin Analysis to our group members and we were able to assess each members strengths and weaknesses, find more information about our belbin analysis [here](belbin-analysis). Furthermore, we aimed to *research* other technologies, and *implement* basic functionality that our application must have. The following is a list of functionality that we aimed to have complete by the end of the first sprint:
 
@@ -14,7 +14,7 @@ During the first sprint of the project, our goal was to establish the role of ea
 3. Secure Login and Register system
 4. Ability to view GPX data as a map form
 
-# Tools
+## Tools
 Further investigation was also done for future tools that the group would use for the development process. This can be found in our technical overview.
 > [!NOTE]  
 > This sprint was aimed to meet functional requirements and nothing else. The tools used in this sprint would be minimal due to how we focused our sprint.
@@ -22,7 +22,14 @@ Further investigation was also done for future tools that the group would use fo
 - Flask for a basic web frontend
 - Sqlite as a database
 
-# SQIRO
+## User Interface Design
+This sprint we focused a lot of effort into the development of the user interface. Through Analysis of the strava app an other sources of inspiration we came up with two design types:
+
+- [Low Fidelity Designs]()
+- [High Fidelity Designs]()
+
+- [ ] Mention how we used a form to choose what design did users liked the most
+## SQIRO
 
 Our initial task was to perform user research to establish the purpose and functionality of our application, based on pre-established non-functional requirements by theproduct owner. A form was also sent out to the public to investigate the functional requirements of our application. 
 
