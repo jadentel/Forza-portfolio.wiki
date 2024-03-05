@@ -2,6 +2,10 @@
 
 Welcome to the official wiki, your comprehensive guide to understanding and navigating the project. Here, you'll find all the essential documentation, from design details and technical specifications to user guides and testing evidence.
 
+## Sprints
+- Completed   [Sprint 1](sprint-1)
+- In-Progress [Sprint 2](sprint-1)
+
 ## Quick Links
 
 - [Project Board/Kanban Chart](#project-boardkanban-chart)
@@ -71,13 +75,4 @@ Quality assurance is key to our projects success. Here, find detailed informatio
 - [Testing Plan](link-to-testing-plan)
 - [Test Reports and Evidence](link-to-test-reports-and-evidence)
 
-## TODO Meeting Minutes (Remove? This is in sprints)
-
-Stay up to date with our projects progress through our meeting minutes. This section provides insights into decisions, discussions, and action items from our team meetings.
-
-- [ ] [Latest Meeting Minutes](link-to-latest-meeting-minutes)
-- [Archive](meetings-list)
-
 ---
-
-We hope this wiki serves as a valuable resource for everyone involved in our project. If you have any questions or require further information, please dont hesitate to contact us or file an issue on our GitHub repository.
