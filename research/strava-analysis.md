@@ -26,8 +26,11 @@ Based on our analysis of the Strava app, we identified the following requirement
 
 - **Leaderboards**: Our app should include leaderboards for segments of activities, allowing users to compare their performance with others.
 
-## Conclusion
-The Strava app provides a compelling user experience for tracking running and cycling activities. Its social features and leaderboards are key to its popularity. We will use these insights to inform the design of our own app.
+
+# User Interface Analysis
+We analysed the user interface of the Strava app to understand its design and usability. We found the following key points:
+
+- *Clean and Simple*: The app has a clean and simple design, with a focus on the key features of activity tracking and social interaction.
 
 ## References
 - [Strava](https://www.strava.com/)
