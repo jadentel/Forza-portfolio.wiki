@@ -27,7 +27,7 @@ We have divided our project's development into sprints here are links to the sum
 	- [x] Make a low fidelity page
 	- [x] Make a high fidelity page
 - [ ] Write the belbin analysis to the wiki 
-- [ ] Write the UML page for the wiki 
+- [ ] Write the UML page for the wiki
 
 ## Project Board/Kanban Chart
 
