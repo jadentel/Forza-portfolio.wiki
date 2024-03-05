@@ -15,6 +15,6 @@ routine.
 ## Site Map
 We designed a site map to help guide the development of the project. The site map outlines the structure of the website and the relationships between different pages.
 
-[[./docs/sitemap.png]]
+[[/docs/sitemap.png]]
 
 ## TODO Database
