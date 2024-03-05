@@ -30,7 +30,7 @@ Our initial task was to perform user research to establish the purpose and funct
 
 We also performed observations as personal users of the app, where one of our group members was tasked to use Strava, a pre-existing route tracker, to discover the components of successful GPS application.
 
-- [Strava Analysis]()
+- [Strava Analysis](strava-analysis)
 
 Based on these observations, we were then able to establish our application's purpose and base functionality, done through a user story, a use case diagram, and a site map. This can be seen in our UML section.
 
