@@ -41,7 +41,7 @@ We also performed observations as personal users of the app, where one of our gr
 
 Based on these observations, we were then able to establish our application's purpose and base functionality, done through a user story, a use case diagram, and a site map. This can be seen in our UML section.
 
-- [UML]()
+- [UML](uml-design)
 
 From further research, we also discovered the GPX file format being used to establish our application's routes, and furthermore decided to implement in the second sprint.
 
