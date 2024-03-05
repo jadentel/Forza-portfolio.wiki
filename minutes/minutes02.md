@@ -39,7 +39,7 @@ Minutes: Vicente Feliu
 
 ## 3. Discussion of Progress
 
-- Discuss the UI findings and mock ups made by mustafa
+- Discuss the UI findings and mock ups made by Mustafa
 - Discuss the findings from Strava and PyTests 
 - Discuss findings on Docker and Github Actions
 - Discuss findings on Jenkins

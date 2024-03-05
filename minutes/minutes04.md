@@ -8,7 +8,7 @@ End Time: 19:30
 Location: Laidlaw Library
 
 Present: Italo, Oliver, Jaden, Mustafa, Vicente
-Absent with apologies: —  
+Absent with apologies: Isaac
 Absent without Apologies: —  
 Chair: Italo
 Minutes: Vicente Feliu

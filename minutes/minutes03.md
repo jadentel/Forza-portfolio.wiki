@@ -59,7 +59,7 @@ Minutes: Vicente Feliu
 ## 4. Risks and Issues
 
 - Not implementing REACT into the project has limited us from learning a powerful framework
-- Organisation has to be on point in order for us to hit our deadline with the MVP
+- Organization has to be on point in order for us to hit our deadline with the MVP
 
 ## 5. Actions Arising
 
