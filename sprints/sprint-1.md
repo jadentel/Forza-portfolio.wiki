@@ -1,6 +1,7 @@
 # Sprint 1 
 
 # Minutes
+
 - [minutes01]()
 - [minutes02]()
 
@@ -11,6 +12,15 @@ During the first sprint of the project, our goal was to establish the role of ea
 - [Belbin Analysis]()
 
 From there we were then able to establish communications between group members and the times for the meetings during each sprint. We decided to meet twice a week, providing independent time for each member to perform their allocated tasks.
+
+# Tools
+
+Further investigation was also done for future tools that the group would use for the development process. This can be found in our technical overview.
+
+- [Technical Overview](./docs/technical-docs#technical-overview)
+- [API Documentation](./docs/technical-docs#api-documentation)
+
+- [ ] What tools we used
 
 # SQIRO
 
@@ -32,4 +42,8 @@ From further research, we also discovered the GPX file format being used to esta
 
 # Risks and Issues
 
+** Sprint Risks **
+
 - [ ] Risks and Issues (Vincent)
+
+** How we resolved **

@@ -71,7 +71,7 @@ Quality assurance is key to our projects success. Here, find detailed informatio
 - [Testing Plan](link-to-testing-plan)
 - [Test Reports and Evidence](link-to-test-reports-and-evidence)
 
-## TODO Meeting Minutes
+## TODO Meeting Minutes (Remove? This is in sprints)
 
 Stay up to date with our projects progress through our meeting minutes. This section provides insights into decisions, discussions, and action items from our team meetings.
 
