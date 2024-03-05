@@ -24,7 +24,7 @@ We have divided our project's development into sprints here are links to the sum
 	- [x] Add link to the belbin-analysis
 - [x] Pass the minutes of docs to the wiki
 - [ ] Add the UI designs to the wiki
-	- [ ] Make a low fidelity page
+	- [x] Make a low fidelity page
 	- [ ] Make a high fidelity page
 - [ ] Write the belbin analysis to the wiki 
 - [ ] Write the UML page for the wiki 

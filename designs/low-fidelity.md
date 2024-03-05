@@ -8,7 +8,7 @@ These are the dashboards that we designed
 
 ## Other components
 ### User Statistics
-![User-stats](User-stats.png)
+![User-stats](./low-fidelity-designs/User-stats.png)
 ### Landing Page
 ![Landing-Page](Landing-Page.png)
 ### Payment Plans
