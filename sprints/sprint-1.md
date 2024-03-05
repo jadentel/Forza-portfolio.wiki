@@ -25,8 +25,8 @@ Further investigation was also done for future tools that the group would use fo
 ## User Interface Design
 This sprint we focused a lot of effort into the development of the user interface. Through Analysis of the strava app an other sources of inspiration we came up with two design types:
 
-- [Low Fidelity Designs]()
-- [High Fidelity Designs]()
+- [Low Fidelity Designs](low-fidelity)
+- [High Fidelity Designs](high-fidelity)
 
 - [ ] Mention how we used a form to choose what design did users liked the most
 ## SQIRO
