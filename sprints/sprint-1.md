@@ -2,25 +2,25 @@
 
 # Minutes
 
-- [minutes01]()
-- [minutes02]()
+- [minutes01](minutes01)
+- [minutes02](minutes02)
 
 # Intro
 
-During the first sprint of the project, our goal was to establish the role of each member of the group. Through Belbin Analysis, we were able to assess each members strengths and weaknesses. 
+During the first sprint of the project, our goal was to establish the role of each member of the group. We applied a Belbin Analysis to our group members and we were able to assess each members strengths and weaknesses, find more information about our belbin analysis [here](belbin-analysis). Furthermore, we aimed to *research* other technologies, and *implement* basic functionality that our application must have. The following is a list of functionality that we aimed to have complete by the end of the first sprint:
 
-- [Belbin Analysis]()
-
-From there we were then able to establish communications between group members and the times for the meetings during each sprint. We decided to meet twice a week, providing independent time for each member to perform their allocated tasks.
+1. Basic Database model
+2. Ability to process and store GPX data
+3. Secure Login and Register system
+4. Ability to view GPX data as a map form
 
 # Tools
-
 Further investigation was also done for future tools that the group would use for the development process. This can be found in our technical overview.
+> [!NOTE]  
+> This sprint was aimed to meet functional requirements and nothing else. The tools used in this sprint would be minimal due to how we focused our sprint.
 
-- [Technical Overview](./docs/technical-docs#technical-overview)
-- [API Documentation](./docs/technical-docs#api-documentation)
-
-- [ ] What tools we used
+- Flask for a basic web frontend
+- Sqlite as a database
 
 # SQIRO
 
