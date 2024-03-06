@@ -1,9 +1,9 @@
 # Sprint 1 
 
 ## Minutes
-
 - [minutes01](minutes01)
 - [minutes02](minutes02)
+- [minutes03](minutes03)
 
 ## Intro
 
