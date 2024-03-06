@@ -5,7 +5,7 @@ During the design phase, we created several UML diagrams for the project. This i
 
 After undergoing research onto popular GPS tracking applications such as Forza, we were able to determine our application's functionality with a Use Case Diagram.
 
-[[/docs/Use\ Case.png]]
+[[/docs/case.png]]
 
 ## User Stories
 As a result a user story was also produced to help guide the development of the project:
@@ -24,4 +24,4 @@ We also designed a site map to help guide the development of the project. The si
 
 After deciding our application's functionality, we were then able to design the structure of its database, seen below:
 
-[[/docs/Initial\ Database\ Model\ Isaac.png]]
+[[/docs/database.png]]
