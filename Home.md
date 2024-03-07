@@ -68,8 +68,9 @@ Understand the overall structure and design decisions that shape our project. Th
 ## Testing Plan and Evidence
 Quality assurance is key to our projects success. Here, find detailed information on our testing strategies, plans, and the evidence of our rigorous testing procedures.
 
-- [Testing Strategy](link-to-testing-strategy)
-- [Testing Plan](link-to-testing-plan)
+- [Testing Frameworks](testing#Testing-Frameworks)
+- [Testing Plan](testing#Testing-Plan)
+- [Test Reports and Evidence](testing#Testing-Evidence)
 
 ---
 	

@@ -1,5 +1,4 @@
 # Testing
-
 ## Introduction
 We belive that testing is a crucial part of the development process, specially in our project that is made of two different components. See our page on [Technical Documentation](technical-docs) for more information about the technologies in our project. In this project we choose to use pytest and playwright to test our application. We chose these tools because they are easy to use and have a good integration with flask and nextjs.
 
@@ -16,3 +15,6 @@ As the part of integration testing we will be testing the interaction between th
 
 ### End to End Testing
 We will be using playwright to simulate user scenarios from start to finish thus testing the whole application in the process.
+
+
+## Testing Evidence
