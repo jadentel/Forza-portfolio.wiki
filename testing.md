@@ -18,3 +18,58 @@ We will be using playwright to simulate user scenarios from start to finish thus
 
 
 ## Testing Evidence
+
+> [!NOTE]
+> The following is the previous content of the testing documentation 
+> which will be updated soon...
+
+## Testing
+
+Unit tests are run inside docker containers as well. The tests are contained
+To unit test the application, we use `playwright` and `pytest`. To install these, run:
+```
+pip install playwright pytest pytest-playwright
+```
+
+### Testing: client
+
+In the near future, I can integrate these steps in the starter shell script.
+
+1. Start the webserver with the starter script
+2. cd into client with `cd client`
+3. run pytest with `pytest`
+
+## Initialize Database for Testing or Development
+Make sure to set the FLASK_APP environment variable to your entry point before running Flask commands.
+
+Bash:
+```
+export FLASK_APP=run.py
+```
+For Windows in Command Prompt, use:
+```
+set FLASK_APP=run.py
+```
+And in PowerShell, use:
+```
+$env:FLASK_APP="run.py"
+```
+
+Then just continue as normal with
+```
+flask db init
+flask db migrate -m "comment for migration"
+flask db upgrade
+```
+
+## Playwright and generating tests
+Playwright code generator
+1. Go to run.py file
+2. Change the DevelopmentConfig to TestingConfig
+3. Start the flask application
+2. run "playwright codegen http://127.0.0.1:5000"
+3. Go to pytest setting on the small box that generates the code
+4. Simulate the website and what you want to test
+5. Copy the code put it in the test file to create tests
+6. Put some asserts throughout the test to check that everything works fine
+6. Run "pytest -s"

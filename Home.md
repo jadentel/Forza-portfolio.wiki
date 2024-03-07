@@ -39,9 +39,9 @@ Our project is organised into sprints, each with its own set of goals and delive
 
 Whether you're a new user or need a refresher, our user documentation has everything you need to know about using our project.
 
-- [Getting Started](./docs/user-docs#getting-started)
-- [User Guide](link-to-user-guide)
-- [FAQs](link-to-faqs)
+- [Getting Started](user-docs#getting-started)
+- [User Guide](user-docs#user-guide)
+- [FAQs](user-docs#faqs)
 
 ## Technical Documentation
 
