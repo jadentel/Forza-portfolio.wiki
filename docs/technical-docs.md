@@ -19,3 +19,7 @@ docker-compose up nextjs-app
 
 ## Technical Overview
 ## API Documentation
+
+- [Contributing Guide](contributing)
+
+The api spec is currently WIP...
