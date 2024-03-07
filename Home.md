@@ -7,6 +7,11 @@ We have divided our project's development into sprints here are links to the sum
 
 - [Sprint 1](sprint-1)
 
+## How to Contribute
+We have the following guides to help contributions to the project
+
+- [Testing](testing)
+
 ## Quick Links
 
 - [Project Board/Kanban Chart](#project-boardkanban-chart)
@@ -16,18 +21,6 @@ We have divided our project's development into sprints here are links to the sum
 - [UI Designs](#ui-designs)
 - [Overall Technical Design](#overall-technical-design)
 - [Testing Plan and Evidence](#testing-plan-and-evidence)
-
-## Task List
-- [x] Write the wiki for the first sprint
-	- [x] Add links to the minutes of the first sprint
-	- [x] Add links to the UI desings
-	- [x] Add link to the belbin-analysis
-- [x] Pass the minutes of docs to the wiki
-- [x] Add the UI designs to the wiki
-	- [x] Make a low fidelity page
-	- [x] Make a high fidelity page
-- [ ] Write the belbin analysis to the wiki 
-- [ ] Write the UML page for the wiki
 
 ## Project Board/Kanban Chart
 
@@ -42,7 +35,7 @@ Our project is organised into sprints, each with its own set of goals and delive
 - [Sprint 1](sprint-1)
 - [Sprint 2](sprint-2)
 
-## TODO User Documentation
+## User Documentation
 
 Whether you're a new user or need a refresher, our user documentation has everything you need to know about using our project.
 
@@ -50,14 +43,14 @@ Whether you're a new user or need a refresher, our user documentation has everyt
 - [User Guide](link-to-user-guide)
 - [FAQs](link-to-faqs)
 
-## TODO Technical Documentation
+## Technical Documentation
 
 For those interested in the technical underpinnings of our project, this section dives deep into the architecture, codebase, and technologies powering our project.
 
-- [Technical Overview](./docs/technical-docs#technical-overview)
-- [API Documentation](./docs/technical-docs#api-documentation)
+- [Technical Overview](technical-docs#technical-overview)
+- [API Documentation](technical-docs#api-documentation)
 
-## TODO UI Designs
+## UI Designs
 
 Explore the visual aspect of our project through our UI designs. This section showcases the design philosophy, wireframes, and final UI mockups.
 
@@ -65,19 +58,18 @@ Explore the visual aspect of our project through our UI designs. This section sh
 - [Wireframes](link-to-wireframes)
 - [UI Mockups](link-to-ui-mockups)
 
-## TODO Overall Technical Design
+## Overall Technical Design
 
 Understand the overall structure and design decisions that shape our project. This document provides a comprehensive overview of the system architecture and design patterns used.
 
 - [System Architecture](link-to-system-architecture)
 - [Design Patterns](link-to-design-patterns)
 
-## TODO Testing Plan and Evidence
-
+## Testing Plan and Evidence
 Quality assurance is key to our projects success. Here, find detailed information on our testing strategies, plans, and the evidence of our rigorous testing procedures.
 
 - [Testing Strategy](link-to-testing-strategy)
 - [Testing Plan](link-to-testing-plan)
-- [Test Reports and Evidence](link-to-test-reports-and-evidence)
 
 ---
+	
