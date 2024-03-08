@@ -53,6 +53,22 @@ And the responses are guaranteed to return at least an appropiat message back, f
 }
 ```
 
+Wrong api keys should return this error:
+
+```json
+{
+    "message" : "Not authenticated"
+}, 401
+```
+
+Any other errors should return this:
+
+```json
+{
+    "message" : "An error occured"
+}, 500
+```
+
 Values should be copied exactly, unless encapsulated by `__Underscores__`. This implies it is variable,
 and more info on it will be provided per example, but they are straight forward.
 
