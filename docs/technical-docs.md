@@ -61,6 +61,14 @@ Wrong api keys should return this error:
 }, 401
 ```
 
+Bad requests should return this error:
+
+```json
+{
+    "message" : "Bad request"
+}, 400
+```
+
 Any other errors should return this:
 
 ```json
