@@ -11,6 +11,7 @@ We have divided our project's development into sprints here are links to the sum
 We have the following guides to help contributions to the project
 
 - [Testing](testing)
+- [Running the Application](technical-docs#Running-the-application)
 
 ## Quick Links
 
