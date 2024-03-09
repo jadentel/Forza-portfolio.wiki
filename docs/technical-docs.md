@@ -1,5 +1,7 @@
 # Technical Documentation
 
+- [Contributing Guide](contributing)
+
 ## Running the application
 ### Installation
 This application is built around docker and docker-compose. Thus you will require to have docker installed on your machine. You can find the installation instructions for docker [here](https://docs.docker.com/get-docker/). Then install docker compose by following the instructions [here](https://docs.docker.com/compose/install/).
@@ -22,8 +24,6 @@ docker-compose up nextjs-app
 It is REALLY important for state changing requests (log in, upload route) forms to include the hidden 'csrf_token'
 All of the server actions will validate it, using schemas from zod library (in the very near future)
 
-- [Contributing Guide](contributing)
-
 The api spec is currently WIP...
 
 ## API Documentation
@@ -34,10 +34,12 @@ We will need to refresh our secret token (or api key) every so often for securit
 
 We also have to look at rate limiting our frontend.
 
+The flask server should always validate and verify the input, remember to never trust user input!
+
 ---
 
 The Flask server hosts an API which the nextjs fronted uses. We will describe the specification here.
-All the requests are POST requests and have 3 headers:
+All requests have 3 headers:
 ```
 {
     Content-Type : application/json,
@@ -46,7 +48,7 @@ All the requests are POST requests and have 3 headers:
 }
 ```
 
-And the responses are guaranteed to return at least an appropiat message back, for example
+And the responses are guaranteed to return at least an appropiate message back, for example
 ```json
 {
     "message" : "Login Successful"
@@ -84,7 +86,7 @@ The spec will be described as follows:
 
 ### Title: ROUTE
 
-**REQUEST**
+**REQUEST : METHOD**
 
 ```json
 {
@@ -106,7 +108,7 @@ _Description on how to calculate the response_
 
 ### Login: `/api/login`
 
-**REQUEST**
+**REQUEST : POST**
 
 ```json
 {
@@ -149,7 +151,7 @@ with cryptographic random numbers.
 
 ### Sign Up: `api/signup`
 
-**REQUEST**
+**REQUEST : POST**
 
 ```json
 {
@@ -171,10 +173,91 @@ with cryptographic random numbers.
 {   // Failure
     "message" : "User with email already exists"
 }, 409
-
-{   // Invalid data provided
-    "message" : "Invalid details"
-}, 422
 ```
 
 Upon recieving this request, we should create a new user with the details provided.
+Make sure to validate the details.
+
+### Session : `api/csrf`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Success",
+    "csrfToken" : "__csrfToken__"
+}, 200
+
+{   // Failure
+    "message" : "Session doesn't exist",
+    "csrfToken" : ""
+}, 404
+```
+
+This endpoint is responsible for returning the csrf token ascociated with a session.
+
+### Getting activities: `api/activity/ids`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID",
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Sucess",
+    "activityIDs" : [__activityIDs__]
+}, 200
+
+{   // Failure
+    "message" : "Error getting activities",
+    "activityIDs" : []
+}, 404
+```
+
+`activityIDs` is a list of only the activity ids a user has.
+
+### Get single activity: `api/activity`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID__",
+    "activityID" : "__activityID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Success",
+    "activity" : {
+        "activityType" : "__activityType__",
+        "createDate" : "__createDate__",
+        "public" : "__public__",
+        "startTime" : "__startTime__",
+        "duration" : "__duration",
+        "distance" : "__distance__"
+    }
+}, 200,
+
+{   // Failure
+    "message" : "Activity not found",
+    "activity" : {}
+}, 404
+```
