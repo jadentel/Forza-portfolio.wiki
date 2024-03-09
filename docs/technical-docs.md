@@ -230,7 +230,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 
 `activityIDs` is a list of only the activity ids a user has.
 
-### Get single activity: `api/activity`
+### Get single activity: `api/activity/get`
 
 **REQUEST : POST**
 
@@ -252,7 +252,14 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
         "public" : "__public__",
         "startTime" : "__startTime__",
         "duration" : "__duration",
-        "distance" : "__distance__"
+        "distance" : "__distance__",
+
+        // TODO: routes
+        // 
+        "route" : {
+            "points" : "__points__"
+            // etc... put related data here
+        }
     }
 }, 200,
 
@@ -261,3 +268,28 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
     "activity" : {}
 }, 404
 ```
+
+TODO: add thumbnail. This can be done as a seperate endpoint in the future, for compatibility and reduce load times?
+
+`activity.route` needs to be implemented
+
+### Upload gpx
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID__",
+    "gpxData" : "__gpxData"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 201
+```
+
+The gpx data is just the gpx data string. The flask server then should process the gpx data (for example generate a thumbnail)
