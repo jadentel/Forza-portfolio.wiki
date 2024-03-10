@@ -1,7 +1,7 @@
 # Form 2 Analysis
 
 # Design Usability
-Having previously planned and created low fidelity designs for our application, we decided to utilise user feedback to determine what components we would apply to the final design. For the sake of keeping the survey short and simple to fill out, we decided to only show users our planned designs for the site's dashboard, which we could then apply to the site overall.
+Having previously planned and created low fidelity designs for our application, we decided to utilise further feedback to determine what components we would apply to the final design. For the sake of keeping the survey short and simple to fill out, we decided to only show users our planned designs for the site's dashboard, which we could then apply to the site overall.
 
 ## Design 1
 [[form2img/lowfidel1.png]]
@@ -36,7 +36,6 @@ As a result of popularity, we opted to choose the majority of design aspects fro
 # Issues (can be deleted)
 > [!NOTE]
 > Less users were found to provide feedback on the second survey, which was later shown to be because of the open ended questions provided for designs 1 and 2. As most individuals that decided to partake in the survey were not familiar with low-fidelity designs, the designs were reviewed more as a final design, rather than a prototype. Furthermore, majority of open feedback was shown to be unapplicable to our application's final design.
-
 > This would be later resolved in the 3rd form, in which we decided to provide multiple choice questions to make the form simpler and faster to fill out.
 
 # Colour Palette
@@ -46,7 +45,7 @@ Based previously on our knowledge of the UI module, we found it imperative to in
 [[form2img/palettes/pace.png]]
 
 ## Palette 2
-[[form2img/palettes/Mix\ Blue.png]]
+[[form2img/palettes/mix.png]]
 
 ## Palette 3
 [[form2img/palettes/Leaf.png]]
