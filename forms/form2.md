@@ -25,18 +25,13 @@ This page contains an expandable side menu (shown on the left) rather than the f
 
 ## Feedback
 
-In terms of usability, this design was shown to have a higher rating overall. We concluded that this was due to its familiarity, where aspects such as the like system for each post were denoted as a heart icon rather the flame, remniscent of popular social media applications such as Instagram. As a result, it was more clear what each aspect of the dashboard was for, making it easier and faster for the user to navigate, and furthermore, more usable. 
+In terms of usability, this design was shown to have a higher rating overall. We concluded that this was due to its familiarity, where aspects such as the like system for each post were denoted as a heart icon rather than the flame icon in design 1, remniscent of popular social media applications such as Instagram. As a result, it was more clear what each aspect of the dashboard was for, making it easier and faster for the user to navigate, and furthermore, more usable. 
 
 # Design Analysis
 
-With regards to improvements, the the poor usage of space was shown to be a common critique of design 1. As a result, our final design would make greater use of the space provided, with thoughts also towards its appearance on mobile.
+With regards to improvements, the the poor usage of space was shown to be a common critique of design 1. As a result, our final design would make greater use of the space provided, with thoughts also towards its appearance on mobile. Further concerns regarding lack of space (i.e. if too much information was displayed at once), could be resolved by the expandable side menu shown in design 2.
 
 As a result of popularity, we opted to choose the majority of design aspects from the second design, such as the application's post layout. However, features shown to be popular in the first design, such as the navigation bar and the user statistics, were also incorporated into our final application.
-
-# Issues (can be deleted)
-> [!NOTE]
-> Less users were found to provide feedback on the second survey, which was later shown to be because of the open ended questions provided for designs 1 and 2. As most individuals that decided to partake in the survey were not familiar with low-fidelity designs, the designs were reviewed more as a final design, rather than a prototype. Furthermore, majority of open feedback was shown to be unapplicable to our application's final design.
-> This would be later resolved in the 3rd form, in which we decided to provide multiple choice questions to make the form simpler and faster to fill out.
 
 # Colour Palette
 Based previously on our knowledge of the UI module, we found it imperative to include an option for users to determine our application's colour palette. With the basis of creating a sports application, we allowed users to rate our ideas for the colours of our final design, with each palette given a rating from 1-5 (5 being the highest score).
