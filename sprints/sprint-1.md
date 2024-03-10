@@ -22,18 +22,11 @@ Further investigation was also done for future tools that the group would use fo
 - Flask for a basic web frontend
 - Sqlite as a database
 
-## User Interface Design
-This sprint we focused a lot of effort into the development of the user interface. Through Analysis of the strava app an other sources of inspiration we came up with two design types:
-
-- [Low Fidelity Designs](low-fidelity)
-- [High Fidelity Designs](high-fidelity)
-
-- [ ] Mention how we used a form to choose what design did users liked the most
 ## SQIRO
 
-Our initial task was to perform user research to establish the purpose and functionality of our application, based on pre-established non-functional requirements by theproduct owner. A form was also sent out to the public to investigate the functional requirements of our application. 
+Our initial task was to perform user research to establish the purpose and functionality of our application, based on pre-established non-functional requirements by theproduct owner. A form was also sent out to the public to investigate the functional requirements of our application. Further analysis can be seen below:
 
-- [Form 1 Analysis]()
+- [Form 1 Analysis](form1)
 
 We also performed observations as personal users of the app, where one of our group members was tasked to use Strava, a pre-existing route tracker, to discover the components of successful GPS application.
 
@@ -46,6 +39,16 @@ Based on these observations, we were then able to establish our application's pu
 From further research, we also discovered the GPX file format being used to establish our application's routes, and furthermore decided to implement in the second sprint.
 
 - [GPX Analysis](gpx-analysis)
+
+## User Interface Design
+This sprint we focused a lot of effort into the development of the user interface. Through Analysis of the strava app an other sources of inspiration we came up with two design types:
+
+- [Low Fidelity Designs](low-fidelity)
+- [High Fidelity Designs](high-fidelity)
+
+This was then sent as the second survey to the public, where the results can be seen below
+
+- [Form 2 Analysis](form2)
 
 # Risks and Issues
 
