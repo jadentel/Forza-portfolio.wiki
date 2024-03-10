@@ -22,7 +22,9 @@ Minutes: Vicente Feliu
 5. Italo talk about Wiki
 6. Oliver talk about the results from the Form
 7. Oliver coursework 1
+
 ## 1. Review of Minutes of Last Meeting
+
 - Look at Mustafa research on the use of REACT for the project
 - Decide if we will be using REACT and Flask or just Flask for development
 - Look at the survey feedback to understand our target audience

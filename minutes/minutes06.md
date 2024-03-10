@@ -4,33 +4,58 @@
 
 Date: Sunday 10th March 2024
 Start Time: 15:00
-End Time:   
-Location:  
+End Time: 17:00  
+Location: LaidLaw Sitting Space
 
-Present: Everyone  
-Absent with apologies: —  
+Present: Italo, Isaac, Oliver, Vicente  
+Absent with apologies: Mustafa
 Absent without Apologies: —  
-Chair:  
+Chair: Italo
 Minutes: Vicente Feliu
 
 ## AGENDA
 
+1. Project Progress
+2. UI Design
+3. API
+4. Minutes for last meeting missing
+5. Milestones in github
+
 ## 1. Review of Minutes of Last Meeting
 
-- Summary and confirmation of the last meeting's minutes.
+- MISSING BECAUSE IM NOT SURE WHAT HAPPENED LAST WEEK
 
 ## 2. Review of Actions from Previous Meetings
 
-- Updates on the status of actions assigned during the previous meetings.
+- Revision of last actions can be seen on the Gantt Chart
 
 ## 3. Discussion of Progress
 
-- Updates and discussions on the current progress of the project.
+- Project Progress
+    - Backend: API/Flask
+    - Frontend Design: Figma
+    - Front Dev: Next.js
+- Timeline
+    - By next week we want to have the API (flask) working with next.js for;
+        - Login
+        - GPX upload
+        - GPX downlaod
+    - Non-registered pages should be working (frontend)
+        - Login
+        - Register
+        - Langing
+        - Pricing
+    - Design
+        - Pricing
+        - Dashboard
+        - Fitness/Plans
+        - Feed Public/Private
+        - Profile
+        - Settings Page
 
 ## 4. Risks and Issues
 
-- Identification and discussion of any new risks or issues.
-- Strategies for mitigation.
+- Designing a website with six people can be hard because there is a lot of people
 
 ## 5. Actions Arising
 
