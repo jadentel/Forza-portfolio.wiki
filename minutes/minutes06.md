@@ -56,11 +56,26 @@ Minutes: Vicente Feliu
 ## 4. Risks and Issues
 
 - Designing a website with six people can be hard because there is a lot of people
+- The implementation of front end using next.js might take a bit of time due to certain members having to learn how to use it.
 
 ## 5. Actions Arising
 
-- New actions to be taken, including the task owner and due date. 
-- (Details can be seen on the Gantt Chart.)
+- Design
+    - Pricing
+    - Dashboard
+    - Fitness/Plans
+    - Feed Public/Private
+    - Profile
+    - Settings Page
+- Non-registered pages should be working (frontend)
+    - Login
+    - Register
+    - Langing
+    - Pricing
+- By next week we want to have the API (flask) working with next.js for;
+    - Login
+    - GPX upload
+    - GPX downlaod
 
 ## 6. Any Other Business (AOB)
 

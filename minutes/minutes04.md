@@ -72,6 +72,6 @@ Minutes: Vicente Feliu
 
 Date: TBD
 Time:  TBD
-Location: TBD 
+Location: TBD
 
 **END**

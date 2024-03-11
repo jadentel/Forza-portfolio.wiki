@@ -11,7 +11,7 @@ Present: Everyone
 Absent with apologies: —  
 Absent without Apologies: —  
 Chair:  
-Minutes: Vicente Feliu
+Minutes: 
 
 ## AGENDA
 
