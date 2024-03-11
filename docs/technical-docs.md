@@ -134,7 +134,12 @@ _Description on how to calculate the response_
 {   // Failure
     "message " : "User doesnt exist",
     "sessionID" : ""
-}, 404
+}, 404,
+
+{   // Failure
+    "message " : "Password is incorrect",
+    "sessionID" : ""
+}, 401
 ```
 
 When the flask server recieves this request, it should check the username and password. If username/password is incorrect, it should
