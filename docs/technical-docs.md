@@ -157,6 +157,7 @@ with cryptographic random numbers.
 {
     "username" : "__username__",
     "password" : "__password__",
+    "confirm_password" : "__confirm_password__",
     "email"    : "__email__",
     "firstName": "__firstName__",
     "lastName" : "__lastName__",
@@ -170,9 +171,13 @@ with cryptographic random numbers.
     "message" : "User created successfully"
 }, 201
 
-{   // Failure
-    "message" : "User with email already exists"
+{   // Failure 
+    "message" : "Email or Username already exists"
 }, 409
+
+{   // Failure
+    "message" : "Passwords do not match"
+}, 400
 ```
 
 Upon recieving this request, we should create a new user with the details provided.
