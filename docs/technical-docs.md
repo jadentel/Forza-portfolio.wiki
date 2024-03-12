@@ -183,10 +183,19 @@ with cryptographic random numbers.
 {   // Failure
     "message" : "Passwords do not match"
 }, 400
+
+{   // Failure
+    "message" : "Invalid email format"
+}, 400
+
+{   // Failure
+    "message" : "__help_message__"
+}, 400
 ```
 
 Upon recieving this request, we should create a new user with the details provided.
-Make sure to validate the details.
+Make sure to validate the details. 
+__help_message includes all input validation for emptiness
 
 ### Session : `api/csrf`
 
