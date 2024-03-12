@@ -152,7 +152,7 @@ If the user is already logged in:
 If the user is not logged in, only the first and third responses are applicable, `forceLogout` doesn't matter.
 
 On the event of a successful login, the flask server should create `sessionId` and `csrfToken`s in the `Sessions` table
-with cryptographic random numbers.
+with cryptographic random numbers. Session ID have a static expiry time of 24 hours.
 
 ### Sign Up: `api/signup`
 
