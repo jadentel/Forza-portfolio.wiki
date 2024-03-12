@@ -154,7 +154,7 @@ If the user is not logged in, only the first and third responses are applicable,
 On the event of a successful login, the flask server should create `sessionId` and `csrfToken`s in the `Sessions` table
 with cryptographic random numbers. Session ID have a static expiry time of 24 hours.
 
-### Sign Up: `api/signup`
+### Register: `api/register`
 
 **REQUEST : POST**
 
