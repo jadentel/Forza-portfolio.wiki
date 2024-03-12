@@ -219,9 +219,14 @@ __help_message includes all input validation for emptiness
     "message" : "Session doesn't exist",
     "csrfToken" : ""
 }, 404
+
+{   // Failure
+    "message" : "Expired session id",
+    "csrfToken" : ""
+}, 404
 ```
 
-This endpoint is responsible for returning the csrf token ascociated with a session.
+This endpoint is responsible for returning the csrf token ascociated with a session. It will only return the csrf token if the session id is still in its validity period
 
 ### Getting activities: `api/activity/ids`
 
