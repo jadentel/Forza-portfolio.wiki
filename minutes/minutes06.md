@@ -83,8 +83,9 @@ Minutes: Vicente Feliu
 
 ## 7. Date and Time of Next Meeting
 
-Date:  
-Time:  
-Location:  
+Date: Wednesday 20th March
+Start Time: 15:30
+End Time: 17:00
+Location: William Bragg Second Floor  
 
 **END**
