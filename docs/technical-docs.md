@@ -30,6 +30,8 @@ The api spec is currently WIP...
 
 ### Security
 
+Store your api keys inside the .env file for the respective project (server/client). This file is in the gitignore for security reasons, so you will need to create the file yourself. The flask api key should be stored with the name `SECRET_KEY`.
+
 We will need to refresh our secret token (or api key) every so often for security reasons.
 
 We also have to look at rate limiting our frontend.
