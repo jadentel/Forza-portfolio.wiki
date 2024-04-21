@@ -108,6 +108,31 @@ _Description on how to calculate the response_
 
 ---
 
+### User info : `/api/user/info`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionId__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "userID" : "__id__",
+    "username" : "__username__",
+    "firstName" : "__firstName__",
+    "lastName" : "__lastName__",
+    "bio" : "__bio__",
+}, 201
+```
+
+On failure (for example expires session token) `message` and the status code should be the same as `api/csrf`, with the rest of the fields blank.
+
 ### Login: `/api/login`
 
 **REQUEST : POST**
@@ -198,6 +223,8 @@ with cryptographic random numbers. Session ID have a static expiry time of 24 ho
 Upon recieving this request, we should create a new user with the details provided.
 Make sure to validate the details. 
 __help_message includes all input validation for emptiness
+
+
 
 ### Session : `api/csrf`
 
