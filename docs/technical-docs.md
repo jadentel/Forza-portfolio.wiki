@@ -354,7 +354,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 If `sessionID` is invalid, return the same status code and message as the csrf endpoint.
 
-### Upload gpx
+### Upload gpx : `/api/activity/upload`
 
 **REQUEST : POST**
 
