@@ -127,6 +127,7 @@ _Description on how to calculate the response_
     "username" : "__username__",
     "firstName" : "__firstName__",
     "lastName" : "__lastName__",
+    "email" : "__email",
     "bio" : "__bio__",
 }, 201
 ```
