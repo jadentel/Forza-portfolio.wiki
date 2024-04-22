@@ -327,6 +327,33 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 `activity.route` needs to be implemented
 
+### Get gpx string : `/api/activity/gpx`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionId__",
+    "activityID" : "__activityId__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "gpxData" : "__gpxString__",
+}, 201
+
+{   // Failure
+    "message" : "Activity doesnt exist",
+    "gpxData" : ""
+}, 404
+```
+
+If `sessionID` is invalid, return the same status code and message as the csrf endpoint.
+
 ### Upload gpx
 
 **REQUEST : POST**
