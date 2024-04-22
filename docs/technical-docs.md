@@ -361,7 +361,10 @@ If `sessionID` is invalid, return the same status code and message as the csrf e
 ```json
 {
     "sessionID" : "__sessionID__",
-    "gpxData" : "__gpxData"
+    "gpxData" : "__gpxData__",
+    "activityName" : "__activityName__",
+    "public" : "__public__",
+    
 }
 ```
 
@@ -372,5 +375,7 @@ If `sessionID` is invalid, return the same status code and message as the csrf e
     "message" : "Success"
 }, 201
 ```
+
+Invalid session ids should return the same message and status code in the csrf response.
 
 The gpx data is just the gpx data string. The flask server then should process the gpx data (for example generate a thumbnail)
