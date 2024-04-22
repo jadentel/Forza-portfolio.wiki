@@ -311,7 +311,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
         // TODO: routes
         // 
         "route" : {
-            "points" : "__points__"
+            "points" : [__points__]
             // etc... put related data here
         }
     }
