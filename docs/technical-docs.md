@@ -311,8 +311,32 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
         // TODO: routes
         // 
         "route" : {
-            "points" : [__points__]
-            // etc... put related data here
+            "waypoints" : [
+                {
+                    "name" : __name__,
+                    "lat" : __lat__,
+                    "lon" : __lon__
+                },
+
+                // ...
+            ],
+            "tracks" : [
+                {
+                    "name" : __name__,
+                    "points" : [
+                        {
+                            "elev" : __elev__,
+                            "time" : __time__,
+                            "lat" : __lat__,
+                            "lon" : __lon__,
+                        }
+
+                        // ...
+                    ]
+                }
+
+                // ...
+            ]
         }
     }
 }, 200,
@@ -321,6 +345,11 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
     "message" : "Activity not found",
     "activity" : {}
 }, 404
+
+{
+    "message" : "User not authorised",
+    "activity" : {}
+}, 401
 ```
 
 TODO: add thumbnail. This can be done as a seperate endpoint in the future, for compatibility and reduce load times?
