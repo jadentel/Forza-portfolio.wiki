@@ -345,11 +345,6 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
     "message" : "Activity not found",
     "activity" : {}
 }, 404
-
-{
-    "message" : "User not authorised",
-    "activity" : {}
-}, 401
 ```
 
 TODO: add thumbnail. This can be done as a seperate endpoint in the future, for compatibility and reduce load times?
