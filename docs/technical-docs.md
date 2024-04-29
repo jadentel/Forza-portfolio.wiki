@@ -443,7 +443,9 @@ The gpx data is just the gpx data string. The flask server then should process t
 {
     "planName" : "__planName__",
     "monthlyPrice" : "__monthlyPrice__",
-    "weeklyActivities" : "__weeklyActivities__"
+    "weeklyActivities" : "__weeklyActivities__",
+    "displayFreeBadge" : "__displayFreeBadge__",
+    "friendsAllowed" : "__friendsAllowed__",
 }
 ```
 
@@ -518,7 +520,9 @@ This gets the list of plans similar to `api/activity/ids`
     "plan" : {
         "planName" : "__planName__",
         "monthlyPrice" : "__monthlyPrice__",
-        "weeklyActivities" : "__weeklyActivities__"
+        "weeklyActivities" : "__weeklyActivities__",
+        "displayFreeBadge" : "__displayFreeBadge__",
+        "friendsAllowed" : "__friendsAllowed__"
     }
 }, 200
 
