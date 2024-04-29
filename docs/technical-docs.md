@@ -403,3 +403,96 @@ If `sessionID` is invalid, return the same status code and message as the csrf e
 Invalid session ids should return the same message and status code in the csrf response.
 
 The gpx data is just the gpx data string. The flask server then should process the gpx data (for example generate a thumbnail)
+
+### Create a plan : `api/plan/create`
+
+**REQUEST : POST**
+
+```json
+{
+    "planName" : "__planName__",
+    "monthlyPrice" : "__monthlyPrice__",
+    "weeklyActivities" : "__weeklyActivities__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+```
+
+if `__weeklyActivities__` is set to -1, the plan has infinite weekly activities.
+
+In case of an error, return an appropiate `message` with an appropiate http status code
+
+### Remove a plan : `api/plan/remove`
+
+**REQUEST : POST**
+
+```json
+{
+    "planId" : "__planId__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "Plan not found."
+}, 404
+```
+### List plan ids : `api/plan/ids`
+
+**REQUEST : POST**
+
+```json
+{
+    // Empty
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "planIDs" : [__planIDs__]
+}, 200
+```
+This gets the list of plans similar to `api/activity/ids`
+
+### Get a plan : `api/plan/ids`
+
+**REQUEST : POST**
+
+```json
+{
+    "planID" : "__planID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "plan" : {
+        "planName" : "__planName__",
+        "monthlyPrice" : "__monthlyPrice__",
+        "weeklyActivities" : "__weeklyActivities__"
+    }
+}, 200
+
+{
+    "message" : "Plan not found",
+    "plan" : {}
+}, 404
+```
