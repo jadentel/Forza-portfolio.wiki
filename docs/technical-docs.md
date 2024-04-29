@@ -398,11 +398,17 @@ If `sessionID` is invalid, return the same status code and message as the csrf e
 {
     "message" : "Success"
 }, 201
+
+{
+    "message" : "Maximum activities for current plan."
+}, 402
 ```
 
 Invalid session ids should return the same message and status code in the csrf response.
 
 The gpx data is just the gpx data string. The flask server then should process the gpx data (for example generate a thumbnail)
+
+**IMPORTANT** Uploading should check the user's current plan and make sure the plan allows it.
 
 ### Create a plan : `api/plan/create`
 
