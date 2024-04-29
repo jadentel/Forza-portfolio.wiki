@@ -351,6 +351,31 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 `activity.route` needs to be implemented
 
+### Getting activities: `api/activity/remove`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID__",
+    "activityID" : "__activityID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Sucess",
+}, 200
+
+{   // Failure
+    "message" : "Activity not found",
+}, 404
+```
+
+Make sure to double check with the user on frontend to prevent accidental deletions
+
 ### Get gpx string : `/api/activity/gpx`
 
 **REQUEST : POST**
