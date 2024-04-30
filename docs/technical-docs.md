@@ -108,13 +108,13 @@ _Description on how to calculate the response_
 
 ---
 
-### User info : `/api/user/info`
+### User ID : `api/user/id`
 
 **REQUEST : POST**
 
 ```json
 {
-    "sessionID" : "__sessionId__"
+    "sessionID" : "__sessionID__"
 }
 ```
 
@@ -123,16 +123,180 @@ _Description on how to calculate the response_
 ```json
 {
     "message" : "Success",
-    "userID" : "__id__",
-    "username" : "__username__",
-    "firstName" : "__firstName__",
-    "lastName" : "__lastName__",
-    "email" : "__email",
-    "bio" : "__bio__",
-}, 201
+    "userID" : "__userID__"
+}
+
+{
+    "message" : "Session not found",
+    "userID" : ""
+}
 ```
 
-On failure (for example expires session token) `message` and the status code should be the same as `api/csrf`, with the rest of the fields blank.
+### User info : `/api/user/info`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "user" : {
+        "userID" : "__id__",
+        "username" : "__username__",
+        "firstName" : "__firstName__",
+        "lastName" : "__lastName__",
+        "email" : "__email",
+        "bio" : "__bio__",
+        "planID" : "__planID__",
+        "friends" : [__firendsUserIDs],
+        "friendRequests":  [__UserIDs__]
+    }
+}, 201
+
+{
+    "message" : "User not found",
+    "user" : {}
+}, 404
+```
+
+### User info : `/api/user/firend/request`
+
+**REQUEST : POST**
+
+```json
+{
+    "from" : "__userID__",
+    "to" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Friend request sent"
+}, 201
+
+{
+    "message" : "User not found",
+}, 404
+
+{
+    "message": "Request already sent"
+}, 409
+```
+
+If either `from` or `to` is an invalid user id, send the error response
+
+### User info : `/api/user/friend/accept`
+
+**REQUEST : POST**
+
+```json
+{
+    "from" : "__userID__",
+    "to" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Friend request accepted",
+}, 201
+
+{
+    "message" : "User not found",
+}, 404
+```
+
+If either `from` or `to` is an invalid user id, send the error response. This should remove the firend request
+
+### User info : `/api/user/friend/remove`
+
+**REQUEST : POST**
+
+```json
+{
+    "from" : "__userID__",
+    "to" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Friend removed"
+}, 201
+
+{
+    "message" : "User not found",
+}, 404
+```
+
+### Subscribe : `api/subscribe`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+    "planID" : "__userID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found",
+}, 404
+
+{
+    "message" : "Plan not found",
+}
+```
+
+After subscribing successfully, make sure to update the expiriry date on the db for the subscription!
+
+### Subscribe : `api/unsubscribe`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found",
+}, 404
+
+{
+    "message" : "User has no plan",
+}, 404
+```
 
 ### Login: `/api/login`
 
@@ -264,7 +428,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 
 ```json
 {
-    "sessionID" : "__sessionID",
+    "userID" : "__userID__",
 }
 ```
 
@@ -290,7 +454,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 
 ```json
 {
-    "sessionID" : "__sessionID__",
+    "userID" : "__userID__",
     "activityID" : "__activityID__",
 }
 ```
@@ -357,7 +521,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 ```json
 {
-    "sessionID" : "__sessionID__",
+    "sessionID" : "__userID__",
     "activityID" : "__activityID__"
 }
 ```
@@ -382,7 +546,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 
 ```json
 {
-    "sessionID" : "__sessionId__",
+    "userID" : "__userID__",
     "activityID" : "__activityId__",
 }
 ```
@@ -409,7 +573,7 @@ If `sessionID` is invalid, return the same status code and message as the csrf e
 
 ```json
 {
-    "sessionID" : "__sessionID__",
+    "sessionID" : "__userID__",
     "gpxData" : "__gpxData__",
     "activityName" : "__activityName__",
     "public" : "__public__",
@@ -502,7 +666,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
 ```
 This gets the list of plans similar to `api/activity/ids`
 
-### Get a plan : `api/plan/ids`
+### Get a plan : `api/plan/get`
 
 **REQUEST : POST**
 
@@ -531,3 +695,4 @@ This gets the list of plans similar to `api/activity/ids`
     "plan" : {}
 }, 404
 ```
+
