@@ -20,7 +20,7 @@ This list is of all the api endpoints that need to be implemented:
 	- [ ] Get GPX String
 	- [ ] Get GPX String
 	- [ ] Upload GPX
-- [ ] Plan API TESTED
+- [x] Plan API TESTED
 	- [x] Create Plan
 	- [x] Remove Plan
 	- [x] List Plan IDs
