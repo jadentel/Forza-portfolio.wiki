@@ -504,6 +504,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 - [Get Single Activity](#get-single-activity--apiactivityget)
 - [Get GPX String](#get-gpx-string--apiactivitygpx)
 - [Upload GPX](#upload-gpx--apiactivityupload)
+- [Get Map Link](#get-map-link--apiactivitymap)
 #### Getting activities id: `api/activity/ids`
 
 **REQUEST : POST**
