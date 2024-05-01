@@ -1,3 +1,31 @@
+# Task List
+This list is of all the api endpoints that need to be implemented:
+- [ ] User API
+	- [ ] User ID
+	- [ ] User Info
+	- [ ] User Friend Request
+	- [ ] User Friend Accept
+	- [ ] User Friend Remove
+- [ ] Subscription API
+	- [ ] Subscribe
+	- [ ] Unsubscribe
+- [ ] Authentication API
+	- [ ] Login
+	- [ ] Register
+	- [ ] Session
+- [ ] Activity API
+	- [ ] Get Activities
+	- [ ] Get Single Activity
+	- [ ] Get GPX String
+- [ ] GPX API
+	- [ ] Get GPX String
+	- [ ] Upload GPX
+- [ ] Plan API
+	- [ ] Create Plan
+	- [ ] Remove Plan
+	- [ ] List Plan IDs
+	- [ ] Get Plan
+
 # Technical Documentation
 
 - [Contributing Guide](contributing)
