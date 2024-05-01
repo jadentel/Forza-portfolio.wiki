@@ -3,6 +3,29 @@
 - [Contributing Guide](contributing)
 
 ## Running the application
+### Quick Links to the API
+- [User ID](#user-id-apiuserid)
+- [User Info](#user-info-apiuserinfo)
+- [User Friend Request](#user-info-apiuserfriendrequest)
+- [User Friend Accept](#user-info-apiuserfriendaccept)
+- [User Friend Remove](#user-info-apiuserfriendremove)
+- [Subscribe](#subscribe-apisubscribe)
+- [Unsubscribe](#subscribe-apiunsubscribe)
+- [Login](#login-apilogin)
+- [Register](#register-apiregister)
+- [Session](#session-apicsrf)
+- [Get Activities](#getting-activities-apiactivityids)
+- [Get Single Activity](#get-single-activity-apiactivityget)
+- [Remove Activity](#getting-activities-apiactivityremove)
+- [Get GPX String](#get-gpx-string-apiactivitygpx)
+- [Upload GPX](#upload-gpx-apiactivityupload)
+- [Create Plan](#create-a-plan-apiplancreate)
+- [Remove Plan](#remove-a-plan-apiplanremove)
+- [List Plan IDs](#list-plan-ids-apiplanids)
+- [Get Plan](#get-a-plan-apiplanget)
+
+
+
 ### Installation
 This application is built around docker and docker-compose. Thus you will require to have docker installed on your machine. You can find the installation instructions for docker [here](https://docs.docker.com/get-docker/). Then install docker compose by following the instructions [here](https://docs.docker.com/compose/install/).
 
