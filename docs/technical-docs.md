@@ -31,8 +31,8 @@ The api spec is currently WIP...
 	
 ## API Documentation
 ### Quick Links to the API
-- [User ID](#user-id)
-- [User Info](#user-info)
+- [User ID](#user-id--apiuserid)
+- [User Info](#user-info-apiuserinfo)
 - [User Friend Request](#user-info-apiuserfriendrequest)
 - [User Friend Accept](#user-info-apiuserfriendaccept)
 - [User Friend Remove](#user-info-apiuserfriendremove)
