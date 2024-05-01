@@ -13,6 +13,7 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] Login
 	- [x] Register
 	- [x] Session
+        - [ ] Log out
 - [ ] Activity API
 	- [ ] Get Activities
 	- [ ] Get Single Activity
@@ -347,6 +348,7 @@ After subscribing successfully, make sure to update the expiriry date on the db 
 - [Login](#login--apilogin)
 - [Register](#register--apiregister)
 - [Session](#session--apicsrf)
+- [Logout](#Logout)
 #### Login: `/api/login`
 
 **REQUEST : POST**
@@ -470,6 +472,28 @@ __help_message includes all input validation for emptiness
 ```
 
 This endpoint is responsible for returning the csrf token ascociated with a session. It will only return the csrf token if the session id is still in its validity period
+
+#### Logout : `api/logout`
+
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__sessionID__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+   "message" : "Session doesn't exist"
+}, 404
+```
 
 ### Activity API
 - [Get Activities](#getting-activities-id--apiactivityids)
