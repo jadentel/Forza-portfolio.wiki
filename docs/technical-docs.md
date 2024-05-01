@@ -25,7 +25,7 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] Remove Plan
 	- [x] List Plan IDs
 	- [x] Get Plan
-- [ ] Admin API NOT DOCUMENTED YET
+- [ ] Admin API
 	- [ ] Get user data
 	- [ ] Get fininancial Data
 
