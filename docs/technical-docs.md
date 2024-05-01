@@ -9,15 +9,14 @@ This list is of all the api endpoints that need to be implemented:
 - [ ] Subscription API
 	- [ ] Subscribe
 	- [ ] Unsubscribe
-- [ ] Authentication API
-	- [ ] Login
-	- [ ] Register
-	- [ ] Session
+- [x] Authentication API
+	- [x] Login
+	- [x] Register
+	- [x] Session
 - [ ] Activity API
 	- [ ] Get Activities
 	- [ ] Get Single Activity
 	- [ ] Get GPX String
-- [ ] GPX API
 	- [ ] Get GPX String
 	- [ ] Upload GPX
 - [ ] Plan API
