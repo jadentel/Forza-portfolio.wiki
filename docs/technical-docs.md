@@ -13,7 +13,7 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] Login
 	- [x] Register
 	- [x] Session
-        - [ ] Log out
+        - [x] Log out
 - [ ] Activity API
 	- [ ] Get Activities
 	- [ ] Get Single Activity
