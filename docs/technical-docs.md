@@ -60,6 +60,7 @@ The api spec is currently WIP...
 - [User API](#user-api)
 - [Subscription API](#subscription-api)
 - [Authentication API](#authentication-api)
+- [Plan API](#plan-api)
 - [Activity API](#activity-api)
 
 ### Security
