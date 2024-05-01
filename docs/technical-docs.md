@@ -3,26 +3,6 @@
 - [Contributing Guide](contributing)
 
 ## Running the application
-### Quick Links to the API
-- [User ID](#user-id-apiuserid)
-- [User Info](#user-info-apiuserinfo)
-- [User Friend Request](#user-info-apiuserfriendrequest)
-- [User Friend Accept](#user-info-apiuserfriendaccept)
-- [User Friend Remove](#user-info-apiuserfriendremove)
-- [Subscribe](#subscribe-apisubscribe)
-- [Unsubscribe](#subscribe-apiunsubscribe)
-- [Login](#login-apilogin)
-- [Register](#register-apiregister)
-- [Session](#session-apicsrf)
-- [Get Activities](#getting-activities-apiactivityids)
-- [Get Single Activity](#get-single-activity-apiactivityget)
-- [Remove Activity](#getting-activities-apiactivityremove)
-- [Get GPX String](#get-gpx-string-apiactivitygpx)
-- [Upload GPX](#upload-gpx-apiactivityupload)
-- [Create Plan](#create-a-plan-apiplancreate)
-- [Remove Plan](#remove-a-plan-apiplanremove)
-- [List Plan IDs](#list-plan-ids-apiplanids)
-- [Get Plan](#get-a-plan-apiplanget)
 
 
 
@@ -48,8 +28,28 @@ It is REALLY important for state changing requests (log in, upload route) forms 
 All of the server actions will validate it, using schemas from zod library (in the very near future)
 
 The api spec is currently WIP...
-
+	
 ## API Documentation
+### Quick Links to the API
+- [User ID](#user-id)
+- [User Info](#user-info)
+- [User Friend Request](#user-info-apiuserfriendrequest)
+- [User Friend Accept](#user-info-apiuserfriendaccept)
+- [User Friend Remove](#user-info-apiuserfriendremove)
+- [Subscribe](#subscribe-apisubscribe)
+- [Unsubscribe](#subscribe-apiunsubscribe)
+- [Login](#login-apilogin)
+- [Register](#register-apiregister)
+- [Session](#session-apicsrf)
+- [Get Activities](#getting-activities-apiactivityids)
+- [Get Single Activity](#get-single-activity-apiactivityget)
+- [Remove Activity](#getting-activities-apiactivityremove)
+- [Get GPX String](#get-gpx-string-apiactivitygpx)
+- [Upload GPX](#upload-gpx-apiactivityupload)
+- [Create Plan](#create-a-plan-apiplancreate)
+- [Remove Plan](#remove-a-plan-apiplanremove)
+- [List Plan IDs](#list-plan-ids-apiplanids)
+- [Get Plan](#get-a-plan-apiplanget)
 
 ### Security
 
