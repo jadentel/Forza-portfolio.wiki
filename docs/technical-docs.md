@@ -791,3 +791,48 @@ This gets the list of plans similar to `api/activity/ids`
 }, 404
 ```
 
+### Admin API endpoints:
+
+#### Get User info: `api/admin/userinfo`
+
+**REQUEST : POST**
+
+```json
+{
+    // empty
+}
+```
+
+```json
+{
+    "message" : "Success",
+    "numRegisteredUsers" : "__numRegisteredUsers__"
+}, 200
+```
+
+**RESPONSE**
+
+#### Get financial info: `api/admin/finance`
+
+**REQUEST : POST**
+
+```json
+{
+    // empty
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+    "data" : [
+        {
+            "planID" : "__planID__",
+            "numSubscribers" : "__numSubscibers__",
+            "monthlyRevenue" : "__monthlyRevenue__"
+        }
+    ]
+}, 200
+```
