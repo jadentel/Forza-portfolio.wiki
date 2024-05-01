@@ -2,10 +2,9 @@
 
 - [Contributing Guide](contributing)
 
-## Running the application
+> :warning: **Warning!** Ensure to read the following security documentation before continuing. [Security](#security)
 
-
-
+  
 ### Installation
 This application is built around docker and docker-compose. Thus you will require to have docker installed on your machine. You can find the installation instructions for docker [here](https://docs.docker.com/get-docker/). Then install docker compose by following the instructions [here](https://docs.docker.com/compose/install/).
 
@@ -31,25 +30,11 @@ The api spec is currently WIP...
 	
 ## API Documentation
 ### Quick Links to the API
-- [User ID](#user-id--apiuserid)
-- [User Info](#user-info-apiuserinfo)
-- [User Friend Request](#user-info-apiuserfriendrequest)
-- [User Friend Accept](#user-info-apiuserfriendaccept)
-- [User Friend Remove](#user-info-apiuserfriendremove)
-- [Subscribe](#subscribe-apisubscribe)
-- [Unsubscribe](#subscribe-apiunsubscribe)
-- [Login](#login-apilogin)
-- [Register](#register-apiregister)
-- [Session](#session-apicsrf)
-- [Get Activities](#getting-activities-apiactivityids)
-- [Get Single Activity](#get-single-activity-apiactivityget)
-- [Remove Activity](#getting-activities-apiactivityremove)
-- [Get GPX String](#get-gpx-string-apiactivitygpx)
-- [Upload GPX](#upload-gpx-apiactivityupload)
-- [Create Plan](#create-a-plan-apiplancreate)
-- [Remove Plan](#remove-a-plan-apiplanremove)
-- [List Plan IDs](#list-plan-ids-apiplanids)
-- [Get Plan](#get-a-plan-apiplanget)
+- [User API](#user-api)
+- [Subscription API](#subscription-api)
+- [Authentication API](#authentication-api)
+- [Activity API](#activity-api)
+- [GPX API](#gpx-api)
 
 ### Security
 
@@ -107,9 +92,10 @@ Any other errors should return this:
 Values should be copied exactly, unless encapsulated by `__Underscores__`. This implies it is variable,
 and more info on it will be provided per example, but they are straight forward.
 
-The spec will be described as follows:
+### Template for the API Specification
+The specification will be in the following format:
 
-### Title: ROUTE
+#### Title: ROUTE
 
 **REQUEST : METHOD**
 
@@ -131,7 +117,13 @@ _Description on how to calculate the response_
 
 ---
 
-### User ID : `api/user/id`
+### User API
+- [User ID](#user-id--apiuserid)
+- [User Info](#user-info--apiuserinfo)
+- [User Friend Request](#user-info--apiuserfriendrequest)
+- [User Friend Accept](#user-info--apiuserfriendaccept)
+- [User Friend Remove](#user-info--apiuserfriendremove)
+#### User ID : `api/user/id`
 
 **REQUEST : POST**
 
@@ -155,7 +147,7 @@ _Description on how to calculate the response_
 }
 ```
 
-### User info : `/api/user/info`
+#### User info : `/api/user/info`
 
 **REQUEST : POST**
 
@@ -189,7 +181,7 @@ _Description on how to calculate the response_
 }, 404
 ```
 
-### User info : `/api/user/firend/request`
+#### User info : `/api/user/firend/request`
 
 **REQUEST : POST**
 
@@ -218,7 +210,7 @@ _Description on how to calculate the response_
 
 If either `from` or `to` is an invalid user id, send the error response
 
-### User info : `/api/user/friend/accept`
+#### User info : `/api/user/friend/accept`
 
 **REQUEST : POST**
 
@@ -243,7 +235,7 @@ If either `from` or `to` is an invalid user id, send the error response
 
 If either `from` or `to` is an invalid user id, send the error response. This should remove the firend request
 
-### User info : `/api/user/friend/remove`
+#### User info : `/api/user/friend/remove`
 
 **REQUEST : POST**
 
@@ -266,7 +258,10 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 }, 404
 ```
 
-### Subscribe : `api/subscribe`
+### Subscription API
+- [Subscribe](#subscribe--apisubscribe)
+- [Unsubscribe](#subscribe--apiunsubscribe)
+#### Subscribe : `api/subscribe`
 
 **REQUEST : POST**
 
@@ -295,7 +290,7 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 
 After subscribing successfully, make sure to update the expiriry date on the db for the subscription!
 
-### Subscribe : `api/unsubscribe`
+#### Subscribe : `api/unsubscribe`
 
 **REQUEST : POST**
 
@@ -321,7 +316,11 @@ After subscribing successfully, make sure to update the expiriry date on the db 
 }, 404
 ```
 
-### Login: `/api/login`
+### Authentication API
+- [Login](#login--apilogin)
+- [Register](#register--apiregister)
+- [Session](#session--apicsrf)
+#### Login: `/api/login`
 
 **REQUEST : POST**
 
@@ -369,7 +368,7 @@ If the user is not logged in, only the first and third responses are applicable,
 On the event of a successful login, the flask server should create `sessionId` and `csrfToken`s in the `Sessions` table
 with cryptographic random numbers. Session ID have a static expiry time of 24 hours.
 
-### Register: `api/register`
+#### Register: `api/register`
 
 **REQUEST : POST**
 
@@ -414,7 +413,7 @@ __help_message includes all input validation for emptiness
 
 
 
-### Session : `api/csrf`
+#### Session : `api/csrf`
 
 **REQUEST : POST**
 
@@ -445,7 +444,11 @@ __help_message includes all input validation for emptiness
 
 This endpoint is responsible for returning the csrf token ascociated with a session. It will only return the csrf token if the session id is still in its validity period
 
-### Getting activities: `api/activity/ids`
+### Activity API
+- [Get Activities](#getting-activities--apiactivityids)
+- [Get Single Activity](#get-single-activity--apiactivityget)
+- [Get GPX String](#get-gpx-string--apiactivitygpx)
+#### Getting activities: `api/activity/ids`
 
 **REQUEST : POST**
 
@@ -471,7 +474,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 
 `activityIDs` is a list of only the activity ids a user has.
 
-### Get single activity: `api/activity/get`
+#### Get single activity: `api/activity/get`
 
 **REQUEST : POST**
 
@@ -538,7 +541,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 `activity.route` needs to be implemented
 
-### Getting activities: `api/activity/remove`
+#### Getting activities: `api/activity/remove`
 
 **REQUEST : POST**
 
@@ -563,7 +566,10 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 Make sure to double check with the user on frontend to prevent accidental deletions
 
-### Get gpx string : `/api/activity/gpx`
+### GPX API
+- [Get GPX String](#get-gpx-string--apiactivitygpx)
+- [Upload GPX](#upload-gpx--apiactivityupload)
+#### Get gpx string : `/api/activity/gpx`
 
 **REQUEST : POST**
 
@@ -590,7 +596,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 
 If `sessionID` is invalid, return the same status code and message as the csrf endpoint.
 
-### Upload gpx : `/api/activity/upload`
+#### Upload gpx : `/api/activity/upload`
 
 **REQUEST : POST**
 
@@ -622,7 +628,12 @@ The gpx data is just the gpx data string. The flask server then should process t
 
 **IMPORTANT** Uploading should check the user's current plan and make sure the plan allows it.
 
-### Create a plan : `api/plan/create`
+### Plan API
+- [Create Plan](#create-a-plan--apiplancreate)
+- [Remove Plan](#remove-a-plan--apiplanremove)
+- [List Plan IDs](#list-plan-ids--apiplanids)
+- [Get Plan](#get-a-plan--apiplanget)
+#### Create a plan : `api/plan/create`
 
 **REQUEST : POST**
 
@@ -648,7 +659,7 @@ if `__weeklyActivities__` is set to -1, the plan has infinite weekly activities.
 
 In case of an error, return an appropiate `message` with an appropiate http status code
 
-### Remove a plan : `api/plan/remove`
+#### Remove a plan : `api/plan/remove`
 
 **REQUEST : POST**
 
@@ -669,7 +680,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
     "message" : "Plan not found."
 }, 404
 ```
-### List plan ids : `api/plan/ids`
+#### List plan ids : `api/plan/ids`
 
 **REQUEST : POST**
 
@@ -689,7 +700,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
 ```
 This gets the list of plans similar to `api/activity/ids`
 
-### Get a plan : `api/plan/get`
+#### Get a plan : `api/plan/get`
 
 **REQUEST : POST**
 
