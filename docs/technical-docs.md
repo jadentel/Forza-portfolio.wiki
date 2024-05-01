@@ -650,7 +650,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 If `sessionID` is invalid, return the same status code and message as the csrf endpoint.
 
 #### Upload gpx : `/api/activity/upload`
-
+	
 **REQUEST : POST**
 
 ```json
@@ -680,6 +680,34 @@ Invalid session ids should return the same message and status code in the csrf r
 The gpx data is just the gpx data string. The flask server then should process the gpx data (for example generate a thumbnail)
 
 **IMPORTANT** Uploading should check the user's current plan and make sure the plan allows it.
+
+#### Get Map Link: `api/activity/map`
+This endpoint will provide the frontend with a hyperlink to a map that shows the activities that where provided in the activityIDs array in the post request. The backend should make the map with folium and then return to the frontend the hyperlink. Use the sessionID to validate the user to only access their activities and use the actititieIDs to make the map.
+**REQUEST : POST**
+
+```json
+{
+    "sessionID" : "__userID__",
+	"activityID": ["__activityID__"]
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "map" : "__HYPERLINK__"
+}, 201
+
+{
+    "message" : "Invalid Activity ID"
+}, 402
+
+{
+    "message" : "Invalid User ID"
+}, 402
+```
 
 ### Plan API
 - [Create Plan](#create-a-plan--apiplancreate)
