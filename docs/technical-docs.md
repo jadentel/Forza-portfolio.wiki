@@ -23,9 +23,9 @@ This list is of all the api endpoints that need to be implemented:
 	- [ ] Get Map Link
 - [ ] Plan API TESTED
 	- [x] Create Plan
-	- [ ] Remove Plan
-	- [ ] List Plan IDs
-	- [ ] Get Plan
+	- [x] Remove Plan
+	- [x] List Plan IDs
+	- [x] Get Plan
 - [ ] Admin API NOT DOCUMENTED YET
 	- [ ] Get user data
 	- [ ] Get fininancial Data
@@ -745,14 +745,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
 ```
 #### List plan ids : `api/plan/ids`
 
-**REQUEST : POST**
-
-```json
-{
-    // Empty
-}
-```
-
+**REQUEST : GET**
 **RESPONSE**
 
 ```json
