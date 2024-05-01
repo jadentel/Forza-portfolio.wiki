@@ -22,9 +22,9 @@ This list is of all the api endpoints that need to be implemented:
 	- [ ] Upload GPX
 - [ ] Plan API TESTED
 	- [x] Create Plan
-	- [ ] Remove Plan
-	- [ ] List Plan IDs
-	- [ ] Get Plan
+	- [x] Remove Plan
+	- [x] List Plan IDs
+	- [x] Get Plan
 - [ ] Admin API NOT DOCUMENTED YET
 	- [ ] Get user data
 	- [ ] Get fininancial Data
