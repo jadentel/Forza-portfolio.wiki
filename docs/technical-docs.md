@@ -1,15 +1,15 @@
 # Task List
 This list is of all the api endpoints that need to be implemented:
-- [ ] User API
+- [ ] User API TESTED
 	- [ ] User ID
 	- [ ] User Info
 	- [ ] User Friend Request
 	- [ ] User Friend Accept
 	- [ ] User Friend Remove
-- [ ] Subscription API
+- [ ] Subscription API TESTED
 	- [ ] Subscribe
 	- [ ] Unsubscribe
-- [x] Authentication API
+- [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
 	- [x] Session
@@ -20,11 +20,14 @@ This list is of all the api endpoints that need to be implemented:
 	- [ ] Get GPX String
 	- [ ] Get GPX String
 	- [ ] Upload GPX
-- [ ] Plan API
+- [ ] Plan API TESTED
 	- [ ] Create Plan
 	- [ ] Remove Plan
 	- [ ] List Plan IDs
 	- [ ] Get Plan
+- [ ] Admin API NOT DOCUMENTED YET
+	- [ ] Get user data
+	- [ ] Get fininancial Data
 
 # Technical Documentation
 
