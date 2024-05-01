@@ -629,7 +629,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 ```json
 {
     "userID" : "__userID__",
-    "activityID" : "__activityId__",
+    "activityID" : ["__activityId__"],
 }
 ```
 
@@ -638,7 +638,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 ```json
 {
     "message" : "Success",
-    "gpxData" : "__gpxString__",
+    "gpxData" : ["__gpxString__"],
 }, 201
 
 {   // Failure
