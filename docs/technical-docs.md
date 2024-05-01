@@ -547,7 +547,7 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 {   // Success
     "message" : "Success",
     "activity" : {
-        "activityType" : "__activityType__",
+        "activityName" : "__activityName__",
         "createDate" : "__createDate__",
         "public" : "__public__",
         "startTime" : "__startTime__",
