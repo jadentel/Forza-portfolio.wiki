@@ -61,7 +61,6 @@ The api spec is currently WIP...
 - [Subscription API](#subscription-api)
 - [Authentication API](#authentication-api)
 - [Activity API](#activity-api)
-- [GPX API](#gpx-api)
 
 ### Security
 
@@ -472,10 +471,12 @@ __help_message includes all input validation for emptiness
 This endpoint is responsible for returning the csrf token ascociated with a session. It will only return the csrf token if the session id is still in its validity period
 
 ### Activity API
-- [Get Activities](#getting-activities--apiactivityids)
+- [Get Activities](#getting-activities-id--apiactivityids)
+- [Remove Activities](#remove-activities--apiactivityremove)
 - [Get Single Activity](#get-single-activity--apiactivityget)
 - [Get GPX String](#get-gpx-string--apiactivitygpx)
-#### Getting activities: `api/activity/ids`
+- [Upload GPX](#upload-gpx--apiactivityupload)
+#### Getting activities id: `api/activity/ids`
 
 **REQUEST : POST**
 
@@ -568,7 +569,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 `activity.route` needs to be implemented
 
-#### Getting activities: `api/activity/remove`
+#### Remove activities: `api/activity/remove`
 
 **REQUEST : POST**
 
@@ -593,9 +594,6 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 Make sure to double check with the user on frontend to prevent accidental deletions
 
-### GPX API
-- [Get GPX String](#get-gpx-string--apiactivitygpx)
-- [Upload GPX](#upload-gpx--apiactivityupload)
 #### Get gpx string : `/api/activity/gpx`
 
 **REQUEST : POST**
