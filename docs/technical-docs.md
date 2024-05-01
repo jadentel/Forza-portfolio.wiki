@@ -706,6 +706,10 @@ The gpx data is just the gpx data string. The flask server then should process t
 {
     "message" : "Success"
 }, 200
+
+{
+    "message" : "Weekly activities count cannot be negative."
+}, 400
 ```
 
 if `__weeklyActivities__` is set to -1, the plan has infinite weekly activities.
