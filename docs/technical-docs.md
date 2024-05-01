@@ -20,7 +20,6 @@ This list is of all the api endpoints that need to be implemented:
 	- [ ] Get GPX String
 	- [ ] Get GPX String
 	- [ ] Upload GPX
-	- [ ] Get Map Link
 - [ ] Plan API TESTED
 	- [x] Create Plan
 	- [ ] Remove Plan
@@ -505,7 +504,6 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 - [Get Single Activity](#get-single-activity--apiactivityget)
 - [Get GPX String](#get-gpx-string--apiactivitygpx)
 - [Upload GPX](#upload-gpx--apiactivityupload)
-- [Get Map Link](#get-map-link--apiactivitymap)
 #### Getting activities id: `api/activity/ids`
 
 **REQUEST : POST**
@@ -745,7 +743,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
 ```
 #### List plan ids : `api/plan/ids`
 
-**REQUEST : POST**
+**REQUEST : GET**
 
 ```json
 {
