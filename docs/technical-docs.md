@@ -727,7 +727,7 @@ In case of an error, return an appropiate `message` with an appropiate http stat
 
 ```json
 {
-    "planId" : "__planId__",
+    "planID" : "__planID__",
 }
 ```
 
