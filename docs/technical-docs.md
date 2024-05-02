@@ -66,6 +66,7 @@ The api spec is currently WIP...
 - [Authentication API](#authentication-api)
 - [Plan API](#plan-api)
 - [Activity API](#activity-api)
+- [Admin API](#admin-api-endpoints)
 
 ### Security
 
