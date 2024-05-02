@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Sunday 10th March 2024
+
 Start Time: 15:00
-End Time: 17:00  
+
+End Time: 17:00
+
 Location: LaidLaw Sitting Space
 
-Present: Italo, Isaac, Oliver, Vicente  
+Present: Italo, Isaac, Oliver, Vicente
+
 Absent with apologies: Mustafa
-Absent without Apologies: —  
+
+Absent without Apologies: —-
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -95,8 +102,9 @@ Minutes: Vicente Feliu
 ## 7. Date and Time of Next Meeting
 
 Date: Wednesday 20th March
+
 Start Time: 15:30
-End Time: 17:00
+
 Location: William Bragg Second Floor  
 
 **END**

@@ -10,10 +10,14 @@ End Time: 19:00
 
 Location: Laidlaw Library
 
-Present: Oliver, Mustafa, Isaac, Jaden  
+Present: Oliver, Mustafa, Isaac, Jaden
+
 Absent with apologies: Italo
-Absent without Apologies: —  
+
+Absent without Apologies: —-
+
 Chair: Mustafa
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -85,7 +89,9 @@ Minutes: Vicente Feliu
 ## 7. Date and Time of Next Meeting
 
 Date: 30/04/2024
+
 Time: 14:00
+
 Location: Michael Sadler
 
 **END**

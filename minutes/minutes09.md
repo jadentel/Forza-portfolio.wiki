@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: 30/04/2024
+
 Start Time: 14:00
+
 End Time: 17:00
+
 Location: Michael Sadler Library
 
 Present: Oliver, Mustafa, Isaac, Jaden, Italo
+
 Absent with apologies: --
-Absent without Apologies: —
+
+Absent without Apologies: —-
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -91,7 +98,9 @@ Minutes: Vicente Feliu
 ## 7. Date and Time of Next Meeting
 
 Date: NINF
+
 Time: NINF
+
 Location: NINF
 
 **END**
