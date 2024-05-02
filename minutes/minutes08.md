@@ -3,8 +3,11 @@
 **COMP2913 Software Engineering Project**
 
 Date: 22/04/2024
+
 Start Time: 18:00
+
 End Time: 19:00
+
 Location: Laidlaw Library
 
 Present: Oliver, Mustafa, Isaac, Jaden  
