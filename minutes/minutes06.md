@@ -23,7 +23,18 @@ Minutes: Vicente Feliu
 
 ## 1. Review of Minutes of Last Meeting
 
-- MISSING BECAUSE IM NOT SURE WHAT HAPPENED LAST WEEK
+- Login
+    - Receive details
+    - Return session
+- Uploading GPX file
+    - Receive file
+    - Return ok or err
+- Get activity ids
+    - Receive sesh token
+    - Return activities ids
+- Get activity data
+    - Recieve {sesh token, act id}
+    - Return activity data
 
 ## 2. Review of Actions from Previous Meetings
 
@@ -79,7 +90,7 @@ Minutes: Vicente Feliu
 
 ## 6. Any Other Business (AOB)
 
-- Discussion of any other matters not included in the agenda.
+- NAOB
 
 ## 7. Date and Time of Next Meeting
 

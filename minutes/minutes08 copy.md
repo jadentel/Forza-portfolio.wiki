@@ -15,38 +15,25 @@ Minutes: Vicente Feliu
 
 ## AGENDA
 
+1. Look at whats been done during the break.
+2. Look at the backlog and assign roles for this week and whats to come next week.
+3. Briefly look at the end steps of the project and teh evaluation that will be needed.
+
 ## 1. Review of Minutes of Last Meeting
 
-- Look at whats been done during the break.
-- Look at the backlog and assign roles for this week and whats to come next week.
-- Briefly look at the end steps of the project and teh evaluation that will be needed.
+- Finish wiki pages for api and testing
+- Login Finished
+    - Connect the front end of the login page to the back end api
+- Registration Finished
+    - Connect the front end of the register page to the back end api
+- Routes page finished
+    - Connect the front end of the route page to the back end api
+- Single Route Page finished
+    - Connect the front end of the route page to the back end api
 
 ## 2. Review of Actions from Previous Meetings
 
-- Finish the system integration
-    - Finish wiki pages for api and testing
-    - Login Finished
-        - Connect the front end of the login page to the back end api
-    - Registration Finished
-        - Connect the front end of the register page to the back end api
-    - Routes page finished
-        - Connect the front end of the route page to the back end api
-    - Single Route Page finished
-        - Connect the front end of the route page to the back end api
-    - Dashboard
-        - Connect the front end of the route page to the back end api
-    - Profile
-        - Connect the front end of the route page to the back end api
-- API friend functionality
-    - Add friends
-    - Search friends
-    - Remove friends
-    - List friends
-- Payment with stripe has to be implemented
-    - Find out how we can confirm that the user has payed
-- Admin api page functionality
-    - Look at using the flask-admin and how to implement it
-- Design for Settings page
+- Revision of last actions can be seen on the Gantt Chart
 
 ## 3. Discussion of Progress
 
@@ -79,7 +66,7 @@ Minutes: Vicente Feliu
 
 ## 5. Actions Arising
 
-- - Backlog check
+- Backlog check
     - Missing payment infromation (Jaden)
     - Missing showing GPX data in map (Oliver)
     - Missing showing multiple GPX data in map (Oliver)
@@ -94,8 +81,8 @@ Minutes: Vicente Feliu
 
 ## 7. Date and Time of Next Meeting
 
-Date: 26/04/2024
-Time: TBD
-Location: TBD
+Date: 30/04/2024
+Time: 14:00
+Location: Michael Sadler
 
 **END**

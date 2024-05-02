@@ -86,12 +86,12 @@ Minutes: Vicente Feliu
 
 ## 6. Any Other Business (AOB)
 
-- Discussion of any other matters not included in the agenda.
+- NAOB
 
 ## 7. Date and Time of Next Meeting
 
-Date: NA 
-Time: NA
-Location: NA  
+Date: 22/04/2024
+Start Time: 18:00
+Location: Laidlaw Library
 
 **END**
