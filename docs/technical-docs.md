@@ -604,7 +604,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 ```json
 {
-    "sessionID" : "__userID__",
+    "userID" : "__userID__",
     "activityID" : "__activityID__"
 }
 ```
