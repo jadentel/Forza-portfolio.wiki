@@ -642,6 +642,7 @@ Make sure to double check with the user on frontend to prevent accidental deleti
     "gpxData" : [
         {
             "error" : "Success" | "Activity doesn't exist",
+            "activityID" : "__activityID__",
             "gpxData" : "__gpxData__"
     ]
 }, 201
