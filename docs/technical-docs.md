@@ -1,11 +1,11 @@
 # Task List
 This list is of all the api endpoints that need to be implemented:
 - [ ] User API TESTED
-	- [ ] User ID
-	- [ ] User Info
-	- [ ] User Friend Request
-	- [ ] User Friend Accept
-	- [ ] User Friend Remove
+	- [x] User ID
+	- [x] User Info
+	- [x] User Friend Request
+	- [x] User Friend Accept
+	- [x] User Friend Remove
 - [ ] Subscription API TESTED
 	- [ ] Subscribe
 	- [ ] Unsubscribe
