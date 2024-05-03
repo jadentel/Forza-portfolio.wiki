@@ -58,7 +58,7 @@ For those interested in the technical underpinnings of our project, this section
 
 ## UI Designs
 
-Explore the visual aspect of our project through our UI designs. This section showcases the design philosophy, wireframes, and final UI mockups.
+Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, and the forms behind towards why we choose them.
 
 - [High Fidelity Designs](high-fidelity)
 - [Low Fidelity Designs](low-fidelity)
