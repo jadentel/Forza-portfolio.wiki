@@ -39,3 +39,6 @@ Conversely, my weaknesses became evident as the project progressed, particularly
 
 # Conclusion
 Overall, the Belbin Analysis was proven to be fairly accurate in terms of defining the nature of each member of the team, and was also able to quickly determine how the group could coordinate with each other. Through the analysis, we were easily able to determine our goals and direction of development.
+
+
+
