@@ -6,6 +6,9 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 We have divided our project's development into sprints here are links to the summary of each of the sprints:
 
 - [Sprint 1](sprint-1)
+- [Sprint 2](sprint-2)
+- [Sprint 3](sprint-3)
+- [Sprint 4](sprint-4)
 
 ## How to Contribute
 We have the following guides to help contributions to the project
@@ -35,6 +38,8 @@ Our project is organised into sprints, each with its own set of goals and delive
 
 - [Sprint 1](sprint-1)
 - [Sprint 2](sprint-2)
+- [Sprint 3](sprint-3)
+- [Sprint 4](sprint-4)
 
 ## User Documentation
 
