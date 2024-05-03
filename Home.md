@@ -61,7 +61,7 @@ For those interested in the technical underpinnings of our project, this section
 Explore the visual aspect of our project through our UI designs. This section showcases the design philosophy, wireframes, and final UI mockups.
 
 - [High Fidelity Designs](high-fidelity)
--[Low Fidelity Designs](low-fidelity)
+- [Low Fidelity Designs](low-fidelity)
 
 ## Testing Plan and Evidence
 Quality assurance is key to our projects success. Here, find detailed information on our testing strategies, plans, and the evidence of our rigorous testing procedures.
