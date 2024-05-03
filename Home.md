@@ -60,16 +60,8 @@ For those interested in the technical underpinnings of our project, this section
 
 Explore the visual aspect of our project through our UI designs. This section showcases the design philosophy, wireframes, and final UI mockups.
 
-- [Design Philosophy](link-to-design-philosophy)
-- [Wireframes](link-to-wireframes)
-- [UI Mockups](link-to-ui-mockups)
-
-## Overall Technical Design
-
-Understand the overall structure and design decisions that shape our project. This document provides a comprehensive overview of the system architecture and design patterns used.
-
-- [System Architecture](link-to-system-architecture)
-- [Design Patterns](link-to-design-patterns)
+- [High Fidelity Designs](high-fidelity)
+-[Low Fidelity Designs](low-fidelity)
 
 ## Testing Plan and Evidence
 Quality assurance is key to our projects success. Here, find detailed information on our testing strategies, plans, and the evidence of our rigorous testing procedures.
@@ -79,4 +71,3 @@ Quality assurance is key to our projects success. Here, find detailed informatio
 - [Test Reports and Evidence](testing#Testing-Evidence)
 
 ---
-	
