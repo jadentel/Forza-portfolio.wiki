@@ -2,7 +2,7 @@
 These designs have more detail and allow for further illustration for how the website would feel
 
 ## User Dashboards Designs
-### Design 1
+#### Design 1
 [[/designs/high-fidelity-designs/hf-dashboard-modern.png]]
 ### Design 1.2
 [[/designs/high-fidelity-designs/hf-dashboard-modern-2.png]]
