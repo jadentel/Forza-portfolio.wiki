@@ -60,8 +60,10 @@ For those interested in the technical underpinnings of our project, this section
 
 Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, and the forms behind towards why we choose them.
 
-- [High Fidelity Designs](high-fidelity)
+- [Form Low Fidelity Designs](form1)
 - [Low Fidelity Designs](low-fidelity)
+- [Form High Fidelity Designs](form2)
+- [High Fidelity Designs](high-fidelity)
 
 ## Testing Plan and Evidence
 Quality assurance is key to our projects success. Here, find detailed information on our testing strategies, plans, and the evidence of our rigorous testing procedures.
