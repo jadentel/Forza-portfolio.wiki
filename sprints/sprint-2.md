@@ -34,6 +34,8 @@ Based on user feedback from previous surveys, we implemented design changes. Thi
 - Enhancing existing UI designs based on the user choice for a green monochrome theme.
 - Incorporating valuable feedback elements from the first design into the highly-rated second design.
 
+## Research
+
 **Premium Subscription Pricing and Market Research**
 
 ***Competitors Pricing Plan***
