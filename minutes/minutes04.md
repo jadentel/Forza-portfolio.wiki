@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Monday 4th March 2024
+
 Start Time: 18:20
+
 End Time: 19:30
+
 Location: Laidlaw Library
 
 Present: Italo, Oliver, Jaden, Mustafa, Vicente
+
 Absent with apologies: Isaac
-Absent without Apologies: —  
+
+Absent without Apologies: —
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA

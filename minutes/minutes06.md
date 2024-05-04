@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Sunday 10th March 2024
+
 Start Time: 15:00
-End Time: 17:00  
+
+End Time: 17:00
+
 Location: LaidLaw Sitting Space
 
-Present: Italo, Isaac, Oliver, Vicente  
+Present: Italo, Isaac, Oliver, Vicente
+
 Absent with apologies: Mustafa
-Absent without Apologies: —  
+
+Absent without Apologies: —-
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -23,7 +30,18 @@ Minutes: Vicente Feliu
 
 ## 1. Review of Minutes of Last Meeting
 
-- MISSING BECAUSE IM NOT SURE WHAT HAPPENED LAST WEEK
+- Login
+    - Receive details
+    - Return session
+- Uploading GPX file
+    - Receive file
+    - Return ok or err
+- Get activity ids
+    - Receive sesh token
+    - Return activities ids
+- Get activity data
+    - Recieve {sesh token, act id}
+    - Return activity data
 
 ## 2. Review of Actions from Previous Meetings
 
@@ -79,13 +97,14 @@ Minutes: Vicente Feliu
 
 ## 6. Any Other Business (AOB)
 
-- Discussion of any other matters not included in the agenda.
+- NAOB
 
 ## 7. Date and Time of Next Meeting
 
 Date: Wednesday 20th March
+
 Start Time: 15:30
-End Time: 17:00
+
 Location: William Bragg Second Floor  
 
 **END**

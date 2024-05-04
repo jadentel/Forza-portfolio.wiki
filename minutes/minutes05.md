@@ -2,49 +2,79 @@
 
 **COMP2913 Software Engineering Project**
 
-Date:
-Start Time:  
-End Time:  
-Location:  
+Date: 6/03/2024
 
-Present: Everyone  
-Absent with apologies: —  
-Absent without Apologies: —  
-Chair:  
-Minutes: 
+Start Time: 17:00
+
+End Time: 19:00
+
+Location: William Bragg
+
+Present: Italo, Jaden, Oliver, Mustafa, Isaac
+
+Absent with apologies: Vicente
+
+Absent without Apologies: —-
+
+Chair: Italo
+
+Minutes: Oliver and Vicente
 
 ## AGENDA
 
+- Topics
+    - Stripe
+    - Site Map
+    - API Spec
+    - NextJS dev
+    - Testing
+
 ## 1. Review of Minutes of Last Meeting
 
-- Summary and confirmation of the last meeting's minutes.
+- Mustafa implementing next.js into the existing flask application and creating API spec
+- Oliver and Italo looking at the wiki implementation and front-end dev
+    - Add Belvin Analisis
+- Vicente Minutes check on the wiki and implement issues into git issue
+- Jaden Admin implementation
+- Isaac MVP Finisher
 
 ## 2. Review of Actions from Previous Meetings
 
-- Updates on the status of actions assigned during the previous meetings.
+- Revision of last actions can be seen on the Gantt Chart
 
 ## 3. Discussion of Progress
 
-- Updates and discussions on the current progress of the project.
+- Login
+    - Receive details
+    - Return session
+- Uploading GPX file
+    - Receive file
+    - Return ok or err
+- Get activity ids
+    - Receive sesh token
+    - Return activities ids
+- Get activity data
+    - Recieve {sesh token, act id}
+    - Return activity data
 
 ## 4. Risks and Issues
 
-- Identification and discussion of any new risks or issues.
-- Strategies for mitigation.
+- No risk and issues
 
 ## 5. Actions Arising
 
-- New actions to be taken, including the task owner and due date. 
-- (Details can be seen on the Gantt Chart.)
+- Actions arising can be seen in the Gantt Chart
 
 ## 6. Any Other Business (AOB)
 
-- Discussion of any other matters not included in the agenda.
+- NOAB
 
 ## 7. Date and Time of Next Meeting
 
-Date:  
-Time:  
-Location:  
+Date: Sunday 10th March 2024
+
+Time: 15:00
+
+Location: LaidLaw Sitting Space
 
 **END**

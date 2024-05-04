@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Wednesday 21st February 2024
+
 Start Time: 15:00
+
 End Time: 17:30
+
 Location: William Bragg Table
 
-Present: Everyone  
-Absent with apologies: —  
-Absent without Apologies: —  
+Present: Everyone
+
+Absent with apologies: —
+
+Absent without Apologies: —
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -78,7 +85,9 @@ Minutes: Vicente Feliu
 ## 7. Date and Time of Next Meeting
 
 Date: Monday 4th March
+
 Time: 18:00 - 19:00
+
 Location: William Bragg
 
 **END**

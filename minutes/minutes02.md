@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Wednesday 14th February
+
 Start Time: 15:30
+
 End Time: 17:00
+
 Location: Edward Boyle Library
 
-Present: Everyone  
-Absent with apologies: —  
-Absent without Apologies: —  
+Present: Everyone
+
+Absent with apologies: —-
+
+Absent without Apologies: —-
+
 Chair: No roles decided
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -72,7 +79,9 @@ Minutes: Vicente Feliu
 ## 7. Date and Time of Next Meeting
 
 Date: Wednesday 21st February 2024
+
 Time: 15:00 - 18:00
+
 Location: William Bragg Building
 
 **END**

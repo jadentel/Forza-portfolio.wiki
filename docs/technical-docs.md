@@ -604,7 +604,7 @@ TODO: add thumbnail. This can be done as a seperate endpoint in the future, for 
 
 ```json
 {
-    "sessionID" : "__userID__",
+    "userID" : "__userID__",
     "activityID" : "__activityID__"
 }
 ```
@@ -630,22 +630,22 @@ Make sure to double check with the user on frontend to prevent accidental deleti
 ```json
 {
     "userID" : "__userID__",
-    "activityID" : ["__activityId__"],
+    "activityIDs" : ["__activityId__"],
 }
 ```
 
 **RESPONSE**
 
 ```json
-{
-    "message" : "Success",
-    "gpxData" : ["__gpxString__"],
-}, 201
-
 {   // Failure
-    "message" : "Activity doesnt exist",
-    "gpxData" : ""
-}, 404
+    "message" : "Success",
+    "gpxData" : [
+        {
+            "error" : "Success" | "Activity doesn't exist",
+            "activityID" : "__activityID__",
+            "gpxData" : "__gpxData__"
+    ]
+}, 201
 ```
 
 If `sessionID` is invalid, return the same status code and message as the csrf endpoint.

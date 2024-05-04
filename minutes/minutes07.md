@@ -3,14 +3,21 @@
 **COMP2913 Software Engineering Project**
 
 Date: Wednesday 20th March
+
 Start Time: 15:30
+
 End Time: 17:00
+
 Location: William Bragg Second Floor
 
-Present: Italo, Jaden, Oliver, Vicente  
+Present: Italo, Jaden, Oliver, Vicente
+
 Absent with apologies: Mustafa, Isaac
-Absent without Apologies: —  
+
+Absent without Apologies: —-
+
 Chair: Italo
+
 Minutes: Vicente Feliu
 
 ## AGENDA
@@ -86,12 +93,14 @@ Minutes: Vicente Feliu
 
 ## 6. Any Other Business (AOB)
 
-- Discussion of any other matters not included in the agenda.
+- NAOB
 
 ## 7. Date and Time of Next Meeting
 
-Date: NA 
-Time: NA
-Location: NA  
+Date: 22/04/2024
+
+Start Time: 18:00
+
+Location: Laidlaw Library
 
 **END**

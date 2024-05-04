@@ -1,15 +1,11 @@
 # Low fidelity
-We produced 5 designs for our app for many pages and components.
-
-## Dashboards
-These are the dashboards that we designed
+These are the basic designs we had for the low fidelity. EXPLANATION
+## Dashboards Designs
+### Design 1
 [[/designs/low-fidelity-designs/lf-dashboard-simple.png]]
+### Design 2
 [[/designs/low-fidelity-designs/lf-dashboard-modern.png]]
-
-## Other components
-### User Statistics
+### User Statistics Design
 [[/designs/low-fidelity-designs/lf-user-stats.png]]
-### Landing Page
-[[/designs/low-fidelity-designs/lf-landing-page.png]]
-### Payment Plans
-[[/designs/low-fidelity-designs/lf-payment-plans.png]]
+### User Routes Design
+[[/designs/low-fidelity-designs/lf-modern-routes.png]]
