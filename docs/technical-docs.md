@@ -213,6 +213,37 @@ _Description on how to calculate the response_
     "user" : {}
 }, 404
 ```
+#### User info : `/api/user/update`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__"
+    "newPassword" : "__newPassword__",
+    "bio" : "__bio__"
+    "firstName" : "__firstName__",
+    "lastName" : "__lastName__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found",
+    "user" : {}
+}, 404
+
+{
+    "message" : "Some fields are empty",
+    "user" : {}
+}, 404
+```
 
 #### User info : `/api/user/firend/request`
 
