@@ -219,9 +219,9 @@ _Description on how to calculate the response_
 
 ```json
 {
-    "userID" : "__userID__"
+    "userID" : "__userID__",
     "newPassword" : "__newPassword__",
-    "bio" : "__bio__"
+    "bio" : "__bio__",
     "firstName" : "__firstName__",
     "lastName" : "__lastName__",
 }
