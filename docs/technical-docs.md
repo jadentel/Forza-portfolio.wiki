@@ -153,7 +153,7 @@ _Description on how to calculate the response_
 ### User API
 - [User ID](#user-id--apiuserid)
 - [User Info](#user-info--apiuserinfo)
-- [User Update Info] (#user-info--apiuserupdateinfo)
+- [User Update Info](#user-info--apiupdateuserinfo)
 - [User Friend Request](#user-info--apiuserfriendrequest)
 - [User Friend Accept](#user-info--apiuserfriendaccept)
 - [User Friend Remove](#user-info--apiuserfriendremove)
