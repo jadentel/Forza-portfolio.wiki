@@ -236,12 +236,10 @@ _Description on how to calculate the response_
 
 {
     "message" : "User not found",
-    "user" : {}
 }, 404
 
 {
     "message" : "Some fields are empty",
-    "user" : {}
 }, 404
 ```
 
