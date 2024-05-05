@@ -246,7 +246,7 @@ _Description on how to calculate the response_
 
 ```json
 {
-    "userID" : "__userID__",
+    "username" : "__username__",
 }
 ```
 
