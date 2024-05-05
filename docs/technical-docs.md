@@ -235,11 +235,11 @@ _Description on how to calculate the response_
 }, 200
 
 {
-    "message" : "User not found",
+    "message" : "User not found"
 }, 404
 
 {
-    "message" : "Some fields are empty",
+    "message" : "Some fields are empty"
 }, 404
 ```
 
