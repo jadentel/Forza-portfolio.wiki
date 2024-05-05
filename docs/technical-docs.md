@@ -317,7 +317,12 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 
 {
     "message" : "Plan not found",
-}
+}, 404
+
+{
+    "message" : "User already has an active subscription",
+}, 400
+
 ```
 
 After subscribing successfully, make sure to update the expiriry date on the db for the subscription!
