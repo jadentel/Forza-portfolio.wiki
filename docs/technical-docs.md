@@ -213,6 +213,30 @@ _Description on how to calculate the response_
 }, 404
 ```
 
+#### Search User : `/api/user/search`
+
+**REQUEST : GET**
+
+```json
+{
+    "userID" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "users" : [_userID_],
+}, 201
+
+{
+    "message" : "User not found",
+    "user" : {}
+}, 404
+```
+
 #### User info : `/api/user/firend/request`
 
 **REQUEST : POST**
