@@ -3,6 +3,7 @@ This list is of all the api endpoints that need to be implemented:
 - [x] User API TESTED
 	- [x] User ID
 	- [x] User Info
+	- [ ] Update User Info
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
