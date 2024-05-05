@@ -255,7 +255,12 @@ _Description on how to calculate the response_
 ```json
 {
     "message" : "Success",
-    "users" : [_userID_],
+    "users" : [{
+	     "userID": _userID_,
+		 "username": _username_,
+		 "firstName": _firstName_,
+		 "lastName": _lastName_
+	}],
 }, 201
 
 {
