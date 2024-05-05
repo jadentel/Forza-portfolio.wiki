@@ -3,12 +3,13 @@ This list is of all the api endpoints that need to be implemented:
 - [x] User API TESTED
 	- [x] User ID
 	- [x] User Info
+	- [x] Update User Info
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
-- [ ] Subscription API TESTED
-	- [ ] Subscribe
-	- [ ] Unsubscribe
+- [x] Subscription API TESTED
+	- [x] Subscribe
+	- [x] Unsubscribe
 - [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
@@ -152,6 +153,7 @@ _Description on how to calculate the response_
 ### User API
 - [User ID](#user-id--apiuserid)
 - [User Info](#user-info--apiuserinfo)
+- [User Update Info](#user-info--apiupdateuserinfo)
 - [User Friend Request](#user-info--apiuserfriendrequest)
 - [User Friend Accept](#user-info--apiuserfriendaccept)
 - [User Friend Remove](#user-info--apiuserfriendremove)
@@ -210,6 +212,31 @@ _Description on how to calculate the response_
 {
     "message" : "User not found",
     "user" : {}
+}, 404
+```
+#### User info : `/api/user/update`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+    "newPassword" : "__newPassword__",
+    "bio" : "__bio__",
+    "firstName" : "__firstName__",
+    "lastName" : "__lastName__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found"
 }, 404
 ```
 
@@ -341,7 +368,12 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 
 {
     "message" : "Plan not found",
-}
+}, 404
+
+{
+    "message" : "User already has an active subscription",
+}, 400
+
 ```
 
 After subscribing successfully, make sure to update the expiriry date on the db for the subscription!
