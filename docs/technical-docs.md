@@ -237,10 +237,6 @@ _Description on how to calculate the response_
 {
     "message" : "User not found"
 }, 404
-
-{
-    "message" : "Some fields are empty"
-}, 404
 ```
 
 #### User info : `/api/user/firend/request`
