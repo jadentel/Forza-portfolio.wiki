@@ -6,9 +6,9 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
-- [ ] Subscription API TESTED
-	- [ ] Subscribe
-	- [ ] Unsubscribe
+- [x] Subscription API TESTED
+	- [x] Subscribe
+	- [x] Unsubscribe
 - [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
