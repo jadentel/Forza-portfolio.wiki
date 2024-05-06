@@ -608,7 +608,13 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 ```json
 {   // Success
     "message" : "Sucess",
-    "activityIDs" : [__activityIDs__]
+    "activityIDs" : [
+        {
+            "username" : "__username__",
+            "userID : "__userID__",
+            "activityID" : "__activityID__"
+        }
+    ]
 }, 200
 
 {   // Failure
