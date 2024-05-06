@@ -4,8 +4,8 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Quick Links
 
-- [Sprints Documentation](#sprints-documentation)
-- [Project Board/Kanban Chart](#project-boardkanban-chart)
+- [Sprints Documentation](#sprints)
+- [Project Board/Kanban Chart](#Project-Gantt-Chart/Kanban-Chart)
 - [How To Contribute](#how-to-contribute)
 - [User Documentation](#user-documentation)
 - [Technical Documentation](#technical-documentation)
@@ -93,6 +93,27 @@ Here we focused on researching the GPX file format and how we can use it for our
 Here we focused on researching the average budget of a student in the UK and the average monthly subscriptions of other applications that have similar objectives to ours. From that information, we decided on the monthly subscription for our application, Forza.
 
 - [Monthly Budget/Subscription Research](monthly-subscription)
+
+## UI Designs
+
+Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, final designs, and the form behind why we chose them.
+
+### Low Fidelity Designs
+Given our target audience being familiar with Strava we decided to base our low fidelity designs of strava. The low fidelity designs can be seen here: 
+
+-[Low Fidelity Designs](low-fidelity)
+
+We then decided to create another survey to see if our users liked the general structure of the design. We also asked them about other secondary structures of the website such as the prefered color scheme. This can be seen here;
+
+-[Low Fidelity Survey](form2)
+
+From the survey results we then decided to move onto producing high fidelity designs which would be used to even further picture what the website would look like.
+
+-[High Fidelity Design](high-fidelity)
+
+Finally, after producing the high fidelity designs and brainstorming as a group. We then decided to moving onto the final designs of what our website would ook like in differet pages and waht the general theme of the website would be like. The designs can be viewed below. 
+
+-[Final Designs](final-designs)
 
 ## Belbin Analysis
 
