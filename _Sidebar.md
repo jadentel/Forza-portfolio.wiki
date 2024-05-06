@@ -1,4 +1,5 @@
-# Quick Guide
+## <p style="text-align: center;">Quick Guide</p>
+
 
 ### Use The Home Page For Full Guide
 
