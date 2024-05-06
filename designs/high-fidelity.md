@@ -1,5 +1,5 @@
 # High Fidelity
-These designs have more detail and allow for further illustration for how the website would feel
+Given the feedback from the [second form](form2), we have decided to adapt the low fidelity designs into the following **high fidelity designs**.
 
 ## User Dashboards Designs
 #### Design 1

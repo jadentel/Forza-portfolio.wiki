@@ -1,12 +1,12 @@
-# Welcome to the Team's 32 Wiki for the Group Project
+# Welcome to the Team 32 Wiki for the Group Project
 
-Welcome to the official wiki, your comprehensive guide to understanding and navigating the project "Forza". Here, you'll find all the essential documentation, from design details and technical specifications to user guides and testing evidence.
+Welcome to the official wiki, your comprehensive guide to understanding and navigating the project "Forza." Here, you'll find all the essential documentation, from design details and technical specifications to user guides and testing evidence.
 
 ## Current Use Case Diagram
 
 Although use case diagrams tend to evolve during Agile development, here is the current use case diagram along with an explanation and a use case story.
 
-- [User Case Diagram](user-case-diagram)
+- [Use Case Diagram](user-case-diagram)
 
 ## Sprints
 
@@ -66,19 +66,22 @@ For those interested in the technical underpinnings of our project, this section
 
 ## UI Designs
 
-Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, final designs, and the forms behind why we chose them.
+Explore the visual aspect of our project through our UI designs. This section showcases the high fidelity, low fidelity, and final designs, as well as the rationale behind them.
 
 ### Low Fidelity Designs
+Given our target audience's familiarity with Strava, we decided to base our low fidelity designs on Strava. The low fidelity designs can be seen here:
 
-- [Form Low Fidelity Designs](form1)
 - [Low Fidelity Designs](low-fidelity)
 
-### High Fidelity Designs
+We then created another survey to see if our users liked the general structure of the design. We also asked them about other secondary structures of the website, such as the preferred color scheme. This can be seen here:
 
-- [Form High Fidelity Designs](form2)
-- [High Fidelity Designs](high-fidelity)
+- [Low Fidelity Survey](form2)
 
-### Final Designs
+From the survey results, we moved on to producing high fidelity designs to further visualize what the website would look like.
+
+- [High Fidelity Design](high-fidelity)
+
+Finally, after producing the high fidelity designs and brainstorming as a group, we decided to move on to the final designs of what our website would look like on different pages and what the general theme would be like. The designs can be viewed below.
 
 - [Final Designs](final-designs)
 
@@ -92,23 +95,29 @@ Quality assurance is key to our project's success. Here, find detailed informati
 
 ## Research
 
-Here is the research we have done for our project. Each piece of research demonstrates the background decision towards why we took such decisions.
+Here is the research we have done for our project. Each piece of research demonstrates the background decision behind why we made certain decisions.
 
-### GPX Analysis Research
+### User Familiarization Research
 
-Here we focused on researching GPX file format and how we can use it for our project.
+When starting our project, we decided to study our target audience by surveying people and asking them questions about GPS tracking apps and sports applications. Below is the link to the forms' answers.
 
-- [GPX Analysis](gpx-analysis)
+- [User Research](form1)
 
 ### Strava Research
 
-Here we focused on researching Strava, an application that athletes use to track their progress. We decided to research this application because it is a reference point for this project.
+Here we focused on researching Strava, an application that athletes use to track their progress. We decided to research this application because it is a reference point for this project and, as pointed out by [our first form](form1), users are most familiar with Strava.
 
 - [Strava Research](strava-analysis)
 
+### GPX Analysis Research
+
+Here we focused on researching the GPX file format and how we can use it for our project.
+
+- [GPX Analysis](gpx-analysis)
+
 ### Student Budgeting/Monthly Subscription
 
-Here we focused on researching the average budget of a student in the UK, and the average monthly subscriptions of other application that have similar objective to ours. From that information we decided on the monthly subscription of our application Forza.
+Here we focused on researching the average budget of a student in the UK and the average monthly subscriptions of other applications that have similar objectives to ours. From that information, we decided on the monthly subscription for our application, Forza.
 
 - [Monthly Budget/Subscription Research](monthly-subscription)
 
