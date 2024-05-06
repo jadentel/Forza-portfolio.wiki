@@ -20,7 +20,7 @@ We continued using our established toolset, with an added focus on integrating S
 
 - Next.js for enhanced front-end development
 - Flask for robust backend APIs
-- SQLite for reliable database management
+- Flask for reliable database management
 - Stripe for payment processing
 
 ## SQIRO
@@ -45,9 +45,9 @@ Focused on integrating Stripe for handling payments and researched the best prac
 
 ### Identified Risks and Issues:
 - **Focus on Design**: There was a concern about spending too much time on design aspects at the expense of functionality.
-- **Impending Break**: The approaching break posed a risk to the continuity of work.
+- **Impending Break**: The break posed a risk to the continuity of work.
 
 ### Actions and Resolutions:
 - **Balanced Focus**: Implemented regular reviews to ensure a balanced focus on both design and functionality.
-- **Break Planning**: Developed a detailed plan to manage tasks during the break, ensuring minimal disruption.
+- **Break Planning**: Developed a detailed plan to manage tasks during/after the break, ensuring minimal disruption.
 

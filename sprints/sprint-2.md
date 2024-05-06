@@ -29,6 +29,7 @@ This sprint saw the introduction of Next.js to our toolset to enhance our front-
 The sprint began with a review of actions from the previous sprint, followed by a deep dive into implementing Next.js into our application. The team also focused on refining the wiki documentation by dividing it into sections for each sprint, which ensured continuous and structured documentation.
 
 ## User Interface Design
+
 Based on user feedback from previous surveys, we implemented design changes. This sprint's efforts resulted in two main tasks:
 
 - Enhancing existing UI designs based on the user choice for a green monochrome theme.
@@ -79,6 +80,7 @@ Building on the previous summary, the study by Alice Campion at Confused.com fur
 (Campion, 2023).
 
 ***Conclusion***
+
 In wrapping up our market analysis, it has become evident that our competitors have strategically positioned themselves with enticing subscription offerings—an average of £7.70 per month and £43.75 annually. When considering the expenditure habits of students, who typically dedicate a modest 1.5% of their monthly budget to self-care and well-being, it's crucial that our pricing structure aligns with their financial constraints and the value they place on such services. To remain competitive and appealing to our student clientele, while also ensuring that cost does not become a prohibitive factor in their access to well-being resources, we have decided to set our monthly subscription at an accessible rate of __£4.99__. Similarly, to encourage long-term commitment to their self-care journey, our annual subscription will be priced at an attractive __£29.99__. These price points are carefully chosen to reflect our commitment to providing affordable self-care solutions to students, thereby supporting their overall well-being without adding undue financial strain.
 
 ## Risks and Issues
