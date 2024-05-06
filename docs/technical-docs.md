@@ -17,6 +17,7 @@ This list is of all the api endpoints that need to be implemented:
         - [x] Log out
 - [x] Activity API 
 	- [x] Get Activities
+    - [ ] Get Feed
 	- [x] Get Single Activity
 	- [x] Get GPX String
 	- [x] Get GPX String
@@ -591,6 +592,32 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 ```
 
 `activityIDs` is a list of only the activity ids a user has.
+
+#### Getting feed activity ids: `api/activity/feed`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Sucess",
+    "activityIDs" : [__activityIDs__]
+}, 200
+
+{   // Failure
+    "message" : "Error getting activities",
+    "activityIDs" : []
+}, 404
+```
+
+`activityIDs` is a list of activity ids of a user's friens' public activities
 
 #### Get single activity: `api/activity/get`
 
