@@ -1,8 +1,10 @@
 # Quick Guide
 
-## Use The Home Page For Full Guide
+### Use The Home Page For Full Guide
 
 [Home](home)
+
+###
 
 [Project Progress](project-board)
 
