@@ -3,12 +3,13 @@ This list is of all the api endpoints that need to be implemented:
 - [x] User API TESTED
 	- [x] User ID
 	- [x] User Info
+	- [x] Update User Info
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
-- [ ] Subscription API TESTED
-	- [ ] Subscribe
-	- [ ] Unsubscribe
+- [x] Subscription API TESTED
+	- [x] Subscribe
+	- [x] Unsubscribe
 - [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
@@ -16,6 +17,7 @@ This list is of all the api endpoints that need to be implemented:
         - [x] Log out
 - [x] Activity API 
 	- [x] Get Activities
+    - [ ] Get Feed
 	- [x] Get Single Activity
 	- [x] Get GPX String
 	- [x] Get GPX String
@@ -152,6 +154,7 @@ _Description on how to calculate the response_
 ### User API
 - [User ID](#user-id--apiuserid)
 - [User Info](#user-info--apiuserinfo)
+- [User Update Info](#user-info--apiupdateuserinfo)
 - [User Friend Request](#user-info--apiuserfriendrequest)
 - [User Friend Accept](#user-info--apiuserfriendaccept)
 - [User Friend Remove](#user-info--apiuserfriendremove)
@@ -205,6 +208,60 @@ _Description on how to calculate the response_
         "friends" : [__firendsUserIDs],
         "friendRequests":  [__UserIDs__]
     }
+}, 201
+
+{
+    "message" : "User not found",
+    "user" : {}
+}, 404
+```
+#### User info : `/api/user/update`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+    "newPassword" : "__newPassword__",
+    "bio" : "__bio__",
+    "firstName" : "__firstName__",
+    "lastName" : "__lastName__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found"
+}, 404
+```
+
+#### Search User : `/api/user/search`
+
+**REQUEST : GET**
+
+```json
+{
+    "username" : "__username__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success",
+    "users" : [{
+	     "userID": _userID_,
+		 "username": _username_,
+		 "firstName": _firstName_,
+		 "lastName": _lastName_
+	}],
 }, 201
 
 {
@@ -317,7 +374,12 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 
 {
     "message" : "Plan not found",
-}
+}, 404
+
+{
+    "message" : "User already has an active subscription",
+}, 400
+
 ```
 
 After subscribing successfully, make sure to update the expiriry date on the db for the subscription!
@@ -530,6 +592,32 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 ```
 
 `activityIDs` is a list of only the activity ids a user has.
+
+#### Getting feed activity ids: `api/activity/feed`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{   // Success
+    "message" : "Sucess",
+    "activityIDs" : [__activityIDs__]
+}, 200
+
+{   // Failure
+    "message" : "Error getting activities",
+    "activityIDs" : []
+}, 404
+```
+
+`activityIDs` is a list of activity ids of a user's friens' public activities
 
 #### Get single activity: `api/activity/get`
 
