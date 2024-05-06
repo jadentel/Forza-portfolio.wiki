@@ -1,6 +1,16 @@
+# Quick Guide
+
+## Use The Home Page For Full Guide
+
 [Home](home)
 
 [Project Progress](project-board)
+
+[Technical Documentation](technical-docs)
+
+[User Documentation](user-docs)
+
+[Testing](testing)
 
 [Use Case Diagram](user-case-diagram)
 
@@ -12,10 +22,6 @@
 
 [Low Fidelity Designs](low-fidelity)
 
-[Design Surver](form2)
+[Design Survey](form2)
 
 [Final Designs](final-designs)
-
-[Testing](testing)
-
-[Technical Docs](technical-docs)
