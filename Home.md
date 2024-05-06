@@ -2,6 +2,12 @@
 
 Welcome to the official wiki, your comprehensive guide to understanding and navigating the project "Forza". Here, you'll find all the essential documentation, from design details and technical specifications to user guides and testing evidence.
 
+## Current Use Case Diagram
+
+Although use case diagrams tend to evolve during Agile development, here is the current use case diagram along with an explanation and a use case story.
+
+- [User Case Diagram](user-case-diagram)
+
 ## Sprints
 
 We have divided our project's development into sprints. Here are links to the summary of each sprint:
@@ -28,7 +34,7 @@ We have the following guides to help contributions to the project:
 - [Overall Technical Design](#overall-technical-design)
 - [Testing Plan and Evidence](#testing-plan-and-evidence)
 
-## Project Gnatt Chart/Kanban Chart
+## Project Gantt Chart/Kanban Chart
 
 Get a glimpse of our project's workflow and current status with our interactive Project Gantt Chart/Kanban Chart. Track progress and see what's next on our road map.
 
@@ -102,7 +108,7 @@ Here we focused on researching Strava, an application that athletes use to track
 
 ### Student Budgeting/Monthly Subscription
 
-Here we focused on researching the average budget of a student in the UK and from that information decided on the monthly subscription of our application Forza.
+Here we focused on researching the average budget of a student in the UK, and the average monthly subscriptions of other application that have similar objective to ours. From that information we decided on the monthly subscription of our application Forza.
 
 - [Monthly Budget/Subscription Research](monthly-subscription)
 
