@@ -4,13 +4,16 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Quick Links
 
-- [Project Board/Kanban Chart](#project-boardkanban-chart)
 - [Sprints Documentation](#sprints-documentation)
+- [Project Board/Kanban Chart](#project-boardkanban-chart)
+- [How To Contribute](#how-to-contribute)
 - [User Documentation](#user-documentation)
 - [Technical Documentation](#technical-documentation)
-- [UI Designs](#ui-designs)
-- [Overall Technical Design](#overall-technical-design)
 - [Testing Plan and Evidence](#testing-plan-and-evidence)
+- [UML Diagrams](#uml-diagrams)
+- [Research](#research)
+- [UI Designs](#ui-designs)
+- [Beblin Analysis](#belbin-analysis)
 
 ## Sprints
 
