@@ -7,6 +7,7 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
+	- [x] User Friend Reject Request
 - [x] Subscription API TESTED
 	- [x] Subscribe
 	- [x] Unsubscribe
@@ -341,6 +342,29 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 ```json
 {
     "message" : "Friend removed"
+}, 201
+
+{
+    "message" : "User not found",
+}, 404
+```
+
+#### User info : `/api/user/friend/reject`
+
+**REQUEST : POST**
+
+```json
+{
+    "from" : "__userID__",
+    "to" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Friend request Rejected",
 }, 201
 
 {
