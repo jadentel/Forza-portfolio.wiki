@@ -1,5 +1,5 @@
 # Testing Introduction
-Testing is an integral part of our development process, ensuring the quality and robustness of our software. This documentation details our approach to testing the backend components of our application api using pytest. We will cover the tools, setup procedures, and the methodologies we employ to maintain high standards of code.
+Testing is an integral part of our development process, ensuring the quality and robustness of our software. This documentation details our approach to testing the backend components of our application api using pytest. We will cover the tools, setup procedures, and the methodologies we employ to maintain high standards of code. We practise Test Driven Developement in this project to ensure that we know what our API are suppose to return.
 
 ## Testing Frameworks
 ### Pytest
@@ -19,7 +19,7 @@ flask db upgrade
 ```
 
 ## Testing Evidence
-Our tests are organized under the tests directory located in (server/app/tests/api). This directory is subdivided into api test containing specific tests to their api calls. We have a testing database that contains data that is required for testing purposes located in data.py. We have made tests for all the api required in the project and compared the results of the return with the api specfication.
+Our tests are organized under the tests directory located in (server/app/tests/api). This directory is subdivided into api test containing specific tests to their api calls. We have a testing database that contains data that is required for testing purposes located in data.py. We have made tests for all the api required in the project.
 
 - test_00_auth.py
 - test_01_user.py
@@ -27,6 +27,8 @@ Our tests are organized under the tests directory located in (server/app/tests/a
 - test_03_plan.py
 - test_04_subscription.py
 - test_05_admin.py
+
+Pytest will execute all the test written in the scripts and make an appropriate API call and compare the returned result with the API Specfication. The API Specification were written first and the tests are built upon it to ensure a clear return output depending on the scenario
 
 ## Running the test
 Once the db is up and running, we can run all test with the following command:
