@@ -1,18 +1,24 @@
 # Testing Introduction
+
 Testing is an integral part of our development process, ensuring the quality and robustness of our software. This documentation details our approach to testing the backend components of our application api using pytest. We will cover the tools, setup procedures, and the methodologies we employ to maintain high standards of code. We practise Test Driven Developement in this project to ensure that we know what our API are suppose to return.
 
 ## Testing Frameworks
+
 ### Pytest
+
 We have chosen pytest for testing due to its simplicity and scalability, which make it an excellent choice for both small and large projects. Pytest allows us to write concise and maintainable tests for both our backend services and frontend interfaces.
 
 ## Testing Setup
-Pytest should already be installed from the docker container however it could be manually installed if you are in your individual local python enviroment with the following command:
+
+Pytest should already be installed from the docker container however it could be manually installed if you are in your individual local python environment with the following command:
 ```
 pip install pytest
 ```
 
 ## Testing Configuration
-To ensure the database is properly setup intially make sure app.db is deleted and run the following command:
+
+To ensure the database is properly setup initially make sure app.db is deleted and run the following command:
+
 ```
 export FLASK_APP=run.py
 flask db init
@@ -21,18 +27,20 @@ flask db upgrade
 ```
 
 ## Testing Evidence
+
 Our tests are organized under the tests directory located in (server/app/tests/api). This directory is subdivided into api test containing specific tests to their api calls. We have a testing database that contains data that is required for testing purposes located in data.py. We have made tests for all the api required in the project.
 
-- test_00_auth.py
-- test_01_user.py
-- test_02_gpx.py
-- test_03_plan.py
-- test_04_subscription.py
-- test_05_admin.py
+- test_00_auth.py --> login/register testing
+- test_01_user.py --> User friend management and basic user get id
+- test_02_gpx.py --> Getting/ uploading/ returning GPX string
+- test_03_plan.py --> Create / delete plans
+- test_04_subscription.py --> User subscribe / unsubscribe plan
+- test_05_admin.py --> Getting necessary admin info
 
-Pytest will execute all the test written in the scripts and make an appropriate API call and compare the returned result with the API Specfication. The API Specification were written first and the tests are built upon it to ensure a clear return output depending on the scenario
+Pytest will execute all the test written in the scripts and make an appropriate API call and compare the returned result with the API Specification. The API Specification were written first and the tests are built upon it to ensure a clear return output depending on the scenario
 
-## Running the test
+## Running the test evidence
+
 Once the db is up and running, we can run all test with the following command in the server directory"
 **Windows/Mac/Linux**
 ```
@@ -45,8 +53,7 @@ However we have a bash script that is able to run the test inside the docker con
 ./run_tests.bash
 ```
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-32/assets/116229317/5648bb8f-52df-401f-81ba-5d8b40540387)
-
+[testing-proof.png]
 
 ## Troubleshooting
 Common Issues
