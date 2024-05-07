@@ -1,5 +1,4 @@
-# Testing
-## Introduction
+# Testing Introduction
 Testing is an integral part of our development process, ensuring the quality and robustness of our software. This documentation details our approach to testing the backend components of our application api using pytest. We will cover the tools, setup procedures, and the methodologies we employ to maintain high standards of code.
 
 ## Testing Frameworks
