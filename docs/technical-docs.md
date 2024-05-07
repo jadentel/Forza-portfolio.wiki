@@ -10,6 +10,7 @@ This list is of all the api endpoints that need to be implemented:
 - [x] Subscription API TESTED
 	- [x] Subscribe
 	- [x] Unsubscribe
+        - [ ] Stripe
 - [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
@@ -409,6 +410,35 @@ After subscribing successfully, make sure to update the expiriry date on the db 
     "message" : "User has no plan",
 }, 404
 ```
+#### Stripe : `api/stripe/register`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+    "planID" : "__planID__",
+    "stripePaymentID" : "__stripePaymentId__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found",
+}, 404
+
+{
+    "message" : "Plan not found",
+}, 404
+```
+
+UserID is a unique column, if the same user tries to make a payment before completing, the previous stripePaymentID should be deleted and replaced with the new one.
 
 ### Authentication API
 - [Login](#login--apilogin)
