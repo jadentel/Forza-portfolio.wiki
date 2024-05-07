@@ -11,6 +11,7 @@ We have chosen pytest for testing due to its simplicity and scalability, which m
 ## Testing Setup
 
 Pytest should already be installed from the docker container however it could be manually installed if you are in your individual local python environment with the following command:
+
 ```
 pip install pytest
 ```
@@ -53,9 +54,13 @@ However we have a bash script that is able to run the test inside the docker con
 ./run_tests.bash
 ```
 
+Here is what the testing should return if all tests passed.
+
 [[testing-proof.png]]
 
 ## Troubleshooting
-Common Issues
-* Dependency errors: Ensure all dependencies are installed as per the projects requirements
-* Enviroment misconfiguration: Ensure that a python enviroment consist of all enviroment variables and are set correctly as descirbed in the configuration section.
+
+**Common Issues**
+
+- Dependency errors: Ensure all dependencies are installed as per the projects requirements
+- Enviroment misconfiguration: Ensure that a python enviroment consist of all enviroment variables and are set correctly as descirbed in the configuration section.
