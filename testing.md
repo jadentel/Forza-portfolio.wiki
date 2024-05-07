@@ -53,7 +53,7 @@ However we have a bash script that is able to run the test inside the docker con
 ./run_tests.bash
 ```
 
-[image](testing-proof.png)
+[[testing-proof.png]]
 
 ## Troubleshooting
 Common Issues
