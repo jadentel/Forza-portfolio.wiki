@@ -29,6 +29,9 @@ Furthermore, this went hand in hand with the weakness of the team worker, in reg
 
 ## CF completer/finisher
 ### Isaac
+From this role my main focus was ensuring prototypes from sprint were put together on time and completing task that is pivotal during the final stages of the project. I ensure the code written were robust and free from erros on the backend side of things. I discovered that my strenghts in my commitment to finishing task as the project goes on.
+
+However i have also identified some weaknesses which includes challenges in team collaboration where constant feedback and iterative changes are the norm. Due to my role as the finisher i may have been engage with less interest during the initial phases.
 
 ## CW company worker
 ### Vicente
