@@ -4,6 +4,8 @@ Given the [feedback](form2) on the [low fidelity design](low-fidelity) and our i
 
 ## Login Page Designs
 
+### Description
+
 The final designs for the login pages present a clear and user-friendly interface to facilitate user authentication.
 
 **Key Elements:**
@@ -39,6 +41,8 @@ The difference between **Design 1** and **Design 2** is the background:
 [[/designs/final-designs/fd-login-2.png]]
 
 ## MyPosts Page Design
+
+### Description
 
 This final design provides a personal space where the user can see their own fitness posts and track their progress.
 
@@ -95,13 +99,18 @@ The difference between **Design 1** and **Design 2** is the layout of informatio
 
 [[/designs/final-designs/fd-my-posts-2.png]]
 
-
 ## Profile Page Design
 
+### Description
+
 The final designs presents sections for user details, friend searches, and pending friend requests. It has a clean, minimalist look with a white and light green color scheme.
+
 ### Profile Section
+
 - **Profile Image**: Large square image with rounded corners for user to put their profile image.
+
 ### User Details Section
+
 - **First Name**: `Vicente`
 - **Last Name**: `Feliu`
 - **Email**: `example@exmaple.com`
@@ -111,6 +120,7 @@ The final designs presents sections for user details, friend searches, and pendi
   - `Cancel`
   
 ### Friend Search and Requests Section
+
 - **Search Friends**:
   - Search field with `Search for user`.
 - **Pending Requests**:
@@ -120,6 +130,7 @@ The final designs presents sections for user details, friend searches, and pendi
     - `Bob Ross`
   
 ### Design Elements
+
 - Rounded borders and cards for different sections.
 - Consistent use of icons and labels.
 - Clean, minimalist layout with a white and light green color scheme.
@@ -128,28 +139,191 @@ The final designs presents sections for user details, friend searches, and pendi
 
 ## Pricing Page Design
 
+A clean and modern pricing page design for the **FORZA** application. It features sections for profile management, friend searching, and pending friend requests.
+
+### Header
+
+- **Logo**: FORZA logo with a heart rate symbol.
+- **Navigation Links**:
+  - `Sign Up`
+  - `Log In`
+
+### Main Section
+
+- **Title**: "Choose the option that best defines you."
+- **Boxes**: These boxes will be where the user is presented the different price plans.
 
 [[/designs/final-designs/fd-pricing.png]]
 
 ## Private Dashboard Designs
 
+### Description
+
+These final designs of the private dashboard show a place where the user can view many routes and put them into a map. This will allow the user to see different statistics and track their progress.
+
+#### Header
+
+- **App Name:** Forza
+- **App Logo:** (Heartbeat symbol)
+- **Main Menu Items:**
+  - Routes
+  - Public Feed
+- **User Profile Icon** (top-right corner)
+
+#### Route Information
+
+- **Map Location:** Users Run
+  - Displayed as a red-lined route on the map
+  - Interactive map allows zoom and movement
+
+#### Route Selection
+
+- **Search Feature:** Allows searching for specific routes
+- **Select All Checkbox:** Toggles selection of all routes
+- **Route List Columns:**
+  - **Selected:** Checkbox for individual route selection
+  - **Name of the Route:** Title of each route
+  - **Time:** Time taken to complete the route
+  - **Location:** Location of the route
+  - **Distance:** Distance covered in the route
+  - **Avg Speed:** Average speed achieved
+
+#### Routes Table Example
+
+- **Route 1:**
+  - **Selected:** ✔️
+  - **Name of the Route:** Morning 5k
+  - **Time:** 2:15
+  - **Location:** Leeds
+  - **Distance:** 5k
+  - **Avg Speed:** 2.5 km/h
+
 #### Design 1
 [[/designs/final-designs/fd-private-dashboard-1.png]]
+
+**Difference:**
+The difference between **Design 1** and **Design 2** is the layout of information:
+
+- **Design 1** presents a more spaced-out design allowing the user more breathing space, however meaning more scrolling for the user therefore more work.
+- **Design 2** presents more compact form of showing the information with everything being closer together
 
 #### Design 2
 [[/designs/final-designs/fd-private-dashboard-2.png]]
 
 ## Routes Page Design
 
+### Description
 
+This final designs of the routes page show a place where the user can view many routes and view or delete them.
+
+#### Header
+
+- **App Name:** Forza
+- **App Logo:** (Heartbeat symbol)
+- **Main Menu Items:**
+  - Routes
+  - Public Feed
+- **User Profile Icon** (top-right corner)
+
+#### Route Information
+
+- **Search Feature:** Allows searching for specific routes
+- **Add Route:** Add a new route
+- **Route List Columns:**
+  - **Name of the Route:** Title of each route
+  - **Time:** Time taken to complete the route
+  - **Location:** Location of the route
+  - **Distance:** Distance covered in the route
+  - **Avg Speed:** Average speed achieved
 
 [[/designs/final-designs/fd-routes.png]]
 
 ## Single Route Page Design
 
+### Description
 
+This final design presents the webpage where the user can view a single route. It is clean and slick but also manages to show the user useful statistics about their route.
+
+### Header Section
+
+- **App Name:** FORZA
+- **Navigation Links:**
+  - Routes (highlighted)
+  - Public Feed
+- **User Profile Icon** (top-right corner)
+
+### Main Content
+
+#### Left Pane
+
+- **Map Display:**
+  - Running route highlighted in red
+
+#### Right Pane
+
+- **Pace Graph:**
+  - A graph of the pace throughout the run of the user
+
+### Route Details Table
+
+- **Name of the Route**
+- **Time**
+- **Location**
+- **Distance**
+- **Avg speed**
+
+### Action Buttons
+
+- **Toggle Switches:**
+  - Make Post Private
+  - Make Post Public
+
+- **Buttons:**
+  - Delete Route
+  - Go Back
 
 [[/designs/final-designs/fd-route.png]]
 
 ## Admin Page Design
+
+### Description
+
+A sleek and minimalistic admin panel for managing users and viewing platform statistics.
+
+### Header Section
+
+
+- **Center:**
+  - "FORZA ADMIN" (Logo Text)
+  - A Symbol/Icon representing the platform
+- **Top-Right:** Circular Avatar (Admin Profile Picture)
+
+### Main Section
+
+#### 1. Statistics Panel
+
+- **Graph:**
+    - Shows the current/future profit of the application.
+
+#### 2. Graph Selector
+
+- Three Circular buttons for changing graph
+
+#### 3. User Management Section
+##### Search and Selection Controls
+- **Buttons:**
+  - "Select All" button
+- **Search Bar:**
+  - Placeholder Text: "Search for user"
+  - Search Icon Button
+
+#### 3. User Information
+
+- Shows the information of the user
+    - **Username**
+    - **Subscription**
+    - **Year Joined**
+    - **Ttoal Km Run**
+    - **Sub Renewal**
+
 [[/designs/final-designs/fd-admin.png]]
