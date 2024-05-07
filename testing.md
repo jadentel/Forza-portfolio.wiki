@@ -30,8 +30,15 @@ Our tests are organized under the tests directory. This directory is subdivided 
 
 ## Running the test
 Once the db is up and running, we can run all test with the following command:
+**Windows/Mac/Linux**
 ```
 pytest
+```
+
+However we have a bash script that is able to run the test inside the docker container
+**Macs/Linux**
+```
+./run_tests.bash
 ```
 
 ## Troubleshooting
