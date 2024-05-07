@@ -4,6 +4,7 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Quick Links
 
+- [Backlog Check](#backlog-check)
 - [Sprints Documentation](#sprints)
 - [Project Board/Kanban Chart](#project-gantt-chartkanban-chart)
 - [How To Contribute](#how-to-contribute)
@@ -14,6 +15,28 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 - [Research](#research)
 - [UI Designs](#ui-designs)
 - [Beblin Analysis](#belbin-analysis)
+
+## Backlog Check
+
+✔️ = Means Done
+
+1. Support user accounts and login ✔️
+2. Display pricing information to customers ✔️
+3. Accept payment from user ✔️
+4. Allow upload and storage of GPS route data ✔️
+5. Display GPS route data on a map ✔️
+6. Display multiple routes on the same map ✔️
+7. Allow owner to display user data ✔️
+8. Allow owner to display future revenue data at a weekly level for up to 1 year ahead ✔️
+9. Allow customer to cancel membership ✔️
+10. Allow customer to download their GPS data ✔️
+11. Allow customer to change payment tariffs ✔️
+12. Provide a responsive user interface ✔️
+13. Ensure proper security for user data ✔️
+14. Provide an informative landing screen for new customers ✔️
+15. Ensure the interface is accessible ✔️
+16. Allow a user to “friend” other users ✔️
+17. Allow friend groups to view shared data on a map ✔️
 
 ## Sprints
 
