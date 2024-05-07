@@ -59,5 +59,3 @@ Based previously on our knowledge of the UI module, we found it imperative to in
 
 ## Palette Analysis
 The most popular palettes according to feedback were palettes 1 and 2. Furthermore, we concluded that the majority of users would prefer to have a monochromatic scheme, in direct contrast to palette 2, shown to have complimentary colours. As a result, we decided to apply palette 3 based on user popularity and our planned direction of the app, as we wanted to provide the inclination of growth to the user, in which the palette could also resemble parks and trails, frequent settings for running (the most popular physical activity, determined in the first survey).
-
-- [ ] include analysis of colour blind users, as an alternative theme is provided for those with photosensitivity, or those with issues with specific colours
