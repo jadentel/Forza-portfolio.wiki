@@ -20,6 +20,7 @@ flask db upgrade
 
 ## Testing Evidence
 Our tests are organized under the tests directory located in (server/app/tests/api). This directory is subdivided into api test containing specific tests to their api calls. We have a testing database that contains data that is required for testing purposes located in data.py. We have made tests for all the api required in the project and compared the results of the return with the api specfication.
+
 - test_00_auth.py
 - test_01_user.py
 - test_02_gpx.py
@@ -39,6 +40,9 @@ However we have a bash script that is able to run the test inside the docker con
 ```
 ./run_tests.bash
 ```
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-32/assets/116229317/5648bb8f-52df-401f-81ba-5d8b40540387)
+
 
 ## Troubleshooting
 Common Issues
