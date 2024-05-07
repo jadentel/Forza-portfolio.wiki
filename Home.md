@@ -18,7 +18,7 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Backlog Check
 
-✔️ = Means Done
+- **✔️ == Done**
 
 1. Support user accounts and login ✔️
 2. Display pricing information to customers ✔️
