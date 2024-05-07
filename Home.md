@@ -99,7 +99,8 @@ Here we focused on researching the average budget of a student in the UK and the
 Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, final designs, and the form behind why we chose them.
 
 ### Low Fidelity Designs
-Given our target audience being familiar with Strava we decided to base our low fidelity designs of strava. The low fidelity designs can be seen here: 
+
+Given our target audience being familiar with Strava we decided to base our low fidelity designs of strava. The low fidelity designs can be seen here:
 
 -[Low Fidelity Designs](low-fidelity)
 
@@ -111,7 +112,7 @@ From the survey results we then decided to move onto producing high fidelity des
 
 -[High Fidelity Design](high-fidelity)
 
-Finally, after producing the high fidelity designs and brainstorming as a group. We then decided to moving onto the final designs of what our website would ook like in differet pages and waht the general theme of the website would be like. The designs can be viewed below. 
+Finally, after producing the high fidelity designs and brainstorming as a group. We then decided to moving onto the final designs of what our website would ook like in differet pages and waht the general theme of the website would be like. The designs can be viewed below.
 
 -[Final Designs](final-designs)
 
