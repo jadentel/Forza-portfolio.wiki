@@ -6,11 +6,13 @@ Testing is an integral part of our development process, ensuring the quality and
 We have chosen pytest for testing due to its simplicity and scalability, which make it an excellent choice for both small and large projects. Pytest allows us to write concise and maintainable tests for both our backend services and frontend interfaces.
 
 ## Testing Setup
+Pytest should already be installed from the docker container however it could be manually installed if you are in your individual local python enviroment with the following command:
 ```
 pip install pytest
 ```
 
 ## Testing Configuration
+To ensure the database is properly setup intially make sure app.db is deleted and run the following command:
 ```
 export FLASK_APP=run.py
 flask db init
@@ -31,7 +33,7 @@ Our tests are organized under the tests directory located in (server/app/tests/a
 Pytest will execute all the test written in the scripts and make an appropriate API call and compare the returned result with the API Specfication. The API Specification were written first and the tests are built upon it to ensure a clear return output depending on the scenario
 
 ## Running the test
-Once the db is up and running, we can run all test with the following command:
+Once the db is up and running, we can run all test with the following command in the server directory"
 **Windows/Mac/Linux**
 ```
 pytest
