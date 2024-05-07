@@ -38,7 +38,12 @@ However i have also identified some weaknesses which includes challenges in team
 I discovered that my strengths in front-end design and documentation closely aligned with my main priorities during development—ensuring clarity and aesthetics while maintaining comprehensive oversight through documentation. My core focus was always on whether the project's design and documentation standards were being met without overwhelming the team, and ensuring that the set goals for each sprint were achievable within the allocated timeframes. Additionally, I was actively involved in setting up the project infrastructure, particularly in ensuring the functionality of the login system and establishing a robust testing framework to support it.
 
 Conversely, my weaknesses became evident as the project progressed, particularly when the team decided to adopt Next.js. This shift introduced a challenge for me; while the new framework promised to optimize our workload and enhance our project's capabilities, I was initially challenged due to my lesser involvement in the coding aspects and my comfort with the previously used Flask. This situation highlighted my struggle with rapid adaptation to new technologies, which was a concern as it could potentially divert time away from leveraging our existing skills.
+
+## CW company worker
 ### Jaden
+On working on this project, most of my involvement was in the backend with the initial focus on researching how we could store and handle the GPX files. My strengths particularly was working with flask due to my previous experience and was able to produce a suitably working prototype earlier on which gave us the scope on how we could build and develop the website.
+
+My weakness became apparent when in the later stages we decided to implement Next.js in our project. The key idea of it was that we could diversify the work load between the frontend and backend so that we could work on it simultaneously and make better use of our time. Even though, towards the end, the adaptation has proven to be a good idea, my lack of knowledge of Next.js became evident and more time was used in researching how to use Next.js.
 
 # Conclusion
 Overall, the Belbin Analysis was proven to be fairly accurate in terms of defining the nature of each member of the team, and was also able to quickly determine how the group could coordinate with each other. Through the analysis, we were easily able to determine our goals and direction of development.
