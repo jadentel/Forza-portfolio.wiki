@@ -62,7 +62,7 @@ Quality assurance is key to our project's success. Here, find detailed informati
 
 ## UML Diagrams
 
-Although we are currently using an Agile Development approach to the project and the structure of our website or use case diagram can change, below is a link to our current UML diagrams.
+Although we are currently using an Agile Development approach to the project and the structure of our website or use case diagram can change, below is a link to our current and past UML diagrams.
 
 - [UML Diagrams](uml-design)
 

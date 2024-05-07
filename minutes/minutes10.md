@@ -147,14 +147,16 @@ Minutes: Vicente Feliu
     - Display pricing information to customers
     - Accept payment from user
 - WIKI
-    - User documentation
-    - Kanban board
-    - UI Designs
-    - Technical Design (UML)
-    - Testing and Plan Evidence
-    - Sprint
-    - Update READMe
-    - Accessability check
+    - User documentation - Vicente
+    - Kanban board - Oliver
+    - UI Designs - Vicente
+    - Technical Design (UML) - Vicente
+    - Testing and Plan Evidence - Isaac
+    - Sprint - Vicente
+    - Update READMe - Vicente
+    - Accessability check - Vicente
+- Final Group Evaluation
+    - Finish the technicality side - Vicente
 
 ## 6. Any Other Business (AOB)
 
