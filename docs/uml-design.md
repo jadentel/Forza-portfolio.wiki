@@ -67,7 +67,7 @@ After deciding our application's functionality, we were then able to design the 
      - `+gpx_data : string`: GPX (GPS Exchange Format) data representing the route.
      - `+activity_id : int`: An integer representing the activity to which this route is linked.
 
-#### Relationships
+### Relationships
 
 1. **User - Activity Relationship:**
    - A diamond shape indicates a relationship between entities.

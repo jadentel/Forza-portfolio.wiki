@@ -5,7 +5,7 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 ## Quick Links
 
 - [Sprints Documentation](#sprints)
-- [Project Board/Kanban Chart](#Project-Gantt-Chart/Kanban-Chart)
+- [Project Board/Kanban Chart](#project-gantt-chartkanban-chart)
 - [How To Contribute](#how-to-contribute)
 - [User Documentation](#user-documentation)
 - [Technical Documentation](#technical-documentation)

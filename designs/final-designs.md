@@ -21,19 +21,21 @@ The final designs for the login pages present a clear and user-friendly interfac
      - **Input Fields:** Simple fields for "Your email" and "Password."
      - **Log In Button:** Prominent CTA button for authentication.
 
+**Summary:**
+This login page effectively combines visual storytelling with a clean and intuitive user interface, encouraging users to sign in or create an account.
+
+#### Design 1
+
+[[/designs/final-designs/fd-login-1.png]]
+
 **Difference:**
 The difference between **Design 1** and **Design 2** is the background:
 
 - **Design 1** presents more of a light theme.
 - **Design 2** presents a dark one.
 
-**Summary:**
-This login page effectively combines visual storytelling with a clean and intuitive user interface, encouraging users to sign in or create an account.
-
-#### Design 1
-[[/designs/final-designs/fd-login-1.png]]
-
 #### Design 2
+
 [[/designs/final-designs/fd-login-2.png]]
 
 ## MyPosts Page Design
@@ -70,13 +72,6 @@ This final design provides a personal space where the user can see their own fit
 
      - **Track Information Card 2:** Identical layout to the first card, showcasing another activity.
 
-**Difference:**
-The difference between **Design 1** and **Design 2** is the layout of information:
-
-- **Design 1** presents more compact form of showing the information with everything being closer together
-- **Design 2** presents a more spaced-out design allowing the user more breathing space, however meaning more scrolling for the user therefore more work.
-
-
 **Summary:**
 The **User Posts Page** design offers a comprehensive and user-friendly layout:
 
@@ -86,16 +81,48 @@ The **User Posts Page** design offers a comprehensive and user-friendly layout:
 
 Overall, this design effectively provides users with a personalized dashboard to track, manage, and improve their fitness journey.
 
-
 #### Design 1
+
 [[/designs/final-designs/fd-my-posts-1.png]]
 
+**Difference:**
+The difference between **Design 1** and **Design 2** is the layout of information:
+
+- **Design 1** presents more compact form of showing the information with everything being closer together
+- **Design 2** presents a more spaced-out design allowing the user more breathing space, however meaning more scrolling for the user therefore more work.
+
 #### Design 2
+
 [[/designs/final-designs/fd-my-posts-2.png]]
 
 
 ## Profile Page Design
 
+The final designs presents sections for user details, friend searches, and pending friend requests. It has a clean, minimalist look with a white and light green color scheme.
+### Profile Section
+- **Profile Image**: Large square image with rounded corners for user to put their profile image.
+### User Details Section
+- **First Name**: `Vicente`
+- **Last Name**: `Feliu`
+- **Email**: `example@exmaple.com`
+- **Phone Number**: `+41 7745 548489`
+- **Buttons**:
+  - `Save Changes`
+  - `Cancel`
+  
+### Friend Search and Requests Section
+- **Search Friends**:
+  - Search field with `Search for user`.
+- **Pending Requests**:
+  - List of friend requests, each with "Accept" and "Reject" buttons:
+    - `Bob Ross`
+    - `Bob Ross`
+    - `Bob Ross`
+  
+### Design Elements
+- Rounded borders and cards for different sections.
+- Consistent use of icons and labels.
+- Clean, minimalist layout with a white and light green color scheme.
 
 [[/designs/final-designs/fd-profile.png]]
 
