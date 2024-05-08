@@ -9,7 +9,7 @@ Welcome to our application! This user guide will walk you through the features a
 1. **Landing Page Navigation**
 
 - Upon entering the website, users are greeted by the landing page.
-[landing-page-1]
+[[userDocImg/landing-page-1]]
 - As users scroll through, they will learn more about the application's features.
 [[user-doc-img/landing-page-2]]
 - The top navigation bar allows users to:
