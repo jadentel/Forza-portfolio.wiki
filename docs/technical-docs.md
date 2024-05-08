@@ -7,9 +7,11 @@ This list is of all the api endpoints that need to be implemented:
 	- [x] User Friend Request
 	- [x] User Friend Accept
 	- [x] User Friend Remove
+	- [x] User Friend Reject Request
 - [x] Subscription API TESTED
 	- [x] Subscribe
 	- [x] Unsubscribe
+        - [ ] Stripe
 - [x] Authentication API TESTED
 	- [x] Login
 	- [x] Register
@@ -347,6 +349,29 @@ If either `from` or `to` is an invalid user id, send the error response. This sh
 }, 404
 ```
 
+#### User info : `/api/user/friend/reject`
+
+**REQUEST : POST**
+
+```json
+{
+    "from" : "__userID__",
+    "to" : "__userID__",
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Friend request Rejected",
+}, 201
+
+{
+    "message" : "User not found",
+}, 404
+```
+
 ### Subscription API
 - [Subscribe](#subscribe--apisubscribe)
 - [Unsubscribe](#subscribe--apiunsubscribe)
@@ -409,6 +434,35 @@ After subscribing successfully, make sure to update the expiriry date on the db 
     "message" : "User has no plan",
 }, 404
 ```
+#### Stripe : `api/stripe/register`
+
+**REQUEST : POST**
+
+```json
+{
+    "userID" : "__userID__",
+    "planID" : "__planID__",
+    "stripePaymentID" : "__stripePaymentId__"
+}
+```
+
+**RESPONSE**
+
+```json
+{
+    "message" : "Success"
+}, 200
+
+{
+    "message" : "User not found",
+}, 404
+
+{
+    "message" : "Plan not found",
+}, 404
+```
+
+UserID is a unique column, if the same user tries to make a payment before completing, the previous stripePaymentID should be deleted and replaced with the new one.
 
 ### Authentication API
 - [Login](#login--apilogin)
@@ -608,7 +662,13 @@ This endpoint is responsible for returning the csrf token ascociated with a sess
 ```json
 {   // Success
     "message" : "Sucess",
-    "activityIDs" : [__activityIDs__]
+    "activityIDs" : [
+        {
+            "username" : "__username__",
+            "userID : "__userID__",
+            "activityID" : "__activityID__"
+        }
+    ]
 }, 200
 
 {   // Failure

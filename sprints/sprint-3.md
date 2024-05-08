@@ -1,6 +1,7 @@
 # Sprint 3
 
 ## Minutes
+
 - [minutes07](minutes07)
 - [minutes08](minutes08)
 - [minutes09](minutes09)

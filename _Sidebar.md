@@ -10,7 +10,7 @@
 
 [Testing](testing)
 
-[Use Case Diagram](user-case-diagram)
+[UML Diagrams](uml-design)
 
 [Beblin Analysis](beblin-analysis)
 

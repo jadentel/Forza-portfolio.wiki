@@ -67,7 +67,7 @@ Minutes: Vicente Feliu
 - Documentation 
     - User guide to the app
     - UI Design section of the wiki
-    - O verall technical design section in the wiki
+    - Overall technical design section in the wiki
     - Minutes 5 and 8 and 9
     - Update the gantt chart
     - Update the kanban board
@@ -97,10 +97,10 @@ Minutes: Vicente Feliu
 
 ## 7. Date and Time of Next Meeting
 
-Date: NINF
+Date: 7/05/2024
 
-Time: NINF
+Time: 15:00
 
-Location: NINF
+Location: William Bragg
 
 **END**

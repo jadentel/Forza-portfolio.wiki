@@ -7,10 +7,10 @@ To prove the validity of the users partaking in the survey, we first gauged thei
 
 [[form1img/usage.png]]
 
-From the results shown, users were proven to be most familiar with Strava. That being so, this became the basis of our functional research, where we could then determine what features had made it the most popular application. 
+From the results shown, users were proven to be most familiar with Strava. That being so, this became the basis of our functional research, where we could then determine what features had made it the most popular application.
 
 # Application Purpose
-Our next goal was to determine the purpose of our application, determined by the most popular physical activities chosen. 
+Our next goal was to determine the purpose of our application, determined by the most popular physical activities chosen.
 
 [[form1img/exercise.png]]
 [[form1img/activity.png]]
@@ -25,4 +25,5 @@ Lastly, we also decided to give those we surveyed to vote on the most important 
 Based on feedback received, we therefore decided to centralise our focus on the user's workout history, yet other features such as social features, were also noted in our low and high fidelity designs, shown below:
 
 - [Low Fidelity Designs](low-fidelity)
+- [Low Fidelity Feedback](form2)
 - [High Fidelity Designs](high-fidelity)

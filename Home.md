@@ -4,8 +4,9 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 
 ## Quick Links
 
-- [Sprints Documentation](#sprints-documentation)
-- [Project Board/Kanban Chart](#project-boardkanban-chart)
+- [Backlog Check](#backlog-check)
+- [Sprints Documentation](#sprints)
+- [Project Board/Kanban Chart](#project-gantt-chartkanban-chart)
 - [How To Contribute](#how-to-contribute)
 - [User Documentation](#user-documentation)
 - [Technical Documentation](#technical-documentation)
@@ -14,6 +15,28 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 - [Research](#research)
 - [UI Designs](#ui-designs)
 - [Beblin Analysis](#belbin-analysis)
+
+## Backlog Check
+
+- **✔️ == Done**
+
+1. Support user accounts and login ✔️
+2. Display pricing information to customers ✔️
+3. Accept payment from user ✔️
+4. Allow upload and storage of GPS route data ✔️
+5. Display GPS route data on a map ✔️
+6. Display multiple routes on the same map ✔️
+7. Allow owner to display user data ✔️
+8. Allow owner to display future revenue data at a weekly level for up to 1 year ahead ✔️
+9. Allow customer to cancel membership ✔️
+10. Allow customer to download their GPS data ✔️
+11. Allow customer to change payment tariffs ✔️
+12. Provide a responsive user interface ✔️
+13. Ensure proper security for user data ✔️
+14. Provide an informative landing screen for new customers ✔️
+15. Ensure the interface is accessible ✔️
+16. Allow a user to “friend” other users ✔️
+17. Allow friend groups to view shared data on a map ✔️
 
 ## Sprints
 
@@ -62,7 +85,7 @@ Quality assurance is key to our project's success. Here, find detailed informati
 
 ## UML Diagrams
 
-Although we are currently using an Agile Development approach to the project and the structure of our website or use case diagram can change, below is a link to our current UML diagrams.
+Although we are currently using an Agile Development approach to the project and the structure of our website or use case diagram can change, below is a link to our current and past UML diagrams.
 
 - [UML Diagrams](uml-design)
 
@@ -93,6 +116,28 @@ Here we focused on researching the GPX file format and how we can use it for our
 Here we focused on researching the average budget of a student in the UK and the average monthly subscriptions of other applications that have similar objectives to ours. From that information, we decided on the monthly subscription for our application, Forza.
 
 - [Monthly Budget/Subscription Research](monthly-subscription)
+
+## UI Designs
+
+Explore the visual aspect of our project through our UI designs. This section showcases the design high fidelity, low fidelity, final designs, and the form behind why we chose them.
+
+### Low Fidelity Designs
+
+Given our target audience being familiar with Strava we decided to base our low fidelity designs of strava. The low fidelity designs can be seen here:
+
+-[Low Fidelity Designs](low-fidelity)
+
+We then decided to create another survey to see if our users liked the general structure of the design. We also asked them about other secondary structures of the website such as the prefered color scheme. This can be seen here;
+
+-[Low Fidelity Survey](form2)
+
+From the survey results we then decided to move onto producing high fidelity designs which would be used to even further picture what the website would look like.
+
+-[High Fidelity Design](high-fidelity)
+
+Finally, after producing the high fidelity designs and brainstorming as a group. We then decided to moving onto the final designs of what our website would ook like in differet pages and waht the general theme of the website would be like. The designs can be viewed below.
+
+-[Final Designs](final-designs)
 
 ## Belbin Analysis
 
