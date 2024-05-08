@@ -85,6 +85,6 @@ The WAVE extension provides a user-friendly interface for analyzing the HTML of 
 
 It's worth noting that while WAVE is a valuable tool, it may occasionally yield false positives, indicating accessibility issues that don't actually exist.
 
-[[testing/wave-testing-2.png]]
+[[testing/testing-proof-2.png]]
 
 In the example above, WAVE flags accessibility errors such as missing labels for input fields or empty buttons and links. However, upon closer inspection, these errors appear to be inaccuracies. For instance, the input text box flagged for a missing label actually contains the label inside the text box. Similarly, the labels for select buttons are positioned correctly above them, yet WAVE fails to recognize them.
