@@ -58,7 +58,7 @@ However we have a bash script that is able to run the test inside the docker con
 
 Here is what the testing should return if all tests passed.
 
-[[testing-proof.png]]
+[[testing/testing-proof.png]]
 
 ### Troubleshooting
 
