@@ -13,7 +13,9 @@ Welcome to our application! This user guide will walk you through the features a
 [[/userDocImg/landing-page-1.png]]
 
 - As users scroll through, they will learn more about the application's features.
+
 [[/userDocImg/landing-page-2.png]]
+
 - The top navigation bar allows users to:
     - Login
     - Register
@@ -132,9 +134,6 @@ Welcome to our application! This user guide will walk you through the features a
 10. Choosing and Purchasing a Plan
 
 - Choose the plan you wish to subscribe to by clicking on the desired option.
-
-[[/userDocImg/payment-page-1.png]]
-
 - You will be redirected to a payment page powered by Stripe.
 - Enter your credit card information securely.
 - Click Pay to complete the transaction
