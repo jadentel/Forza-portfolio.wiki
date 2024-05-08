@@ -40,7 +40,7 @@ For more detail on the second sprint go to [Sprint 4](sprint-4)
 
 ### Description
 
-In alignment with our Gantt Chart, we've adopted Kanban boards to streamline task allocation and progress tracking. Each sprint is represented by its own board, with weekly intervals providing structured deadlines for task completion. This approach fosters agile task management and team collaboration, with tasks organized into columns reflecting different stages of completion. In addition by using Trello we were able to assign roles to each task within the boards, promoting accountability. The integration of Kanban boards into our workflow has significantly enhanced productivity, transparency, and efficiency in task allocation and monitoring.
+In alignment with our Gantt Chart, we adopted Kanban boards to streamline task allocation and progress tracking. Each sprint is represented by its own board, with weekly intervals providing structured deadlines for task completion. This approach fosters agile task management and team collaboration, with tasks organized into columns reflecting different stages of completion. In addition by using Trello we were able to assign roles to each task within the boards, promoting accountability. The integration of Kanban boards into our workflow has significantly enhanced productivity, transparency, and efficiency in task allocation and monitoring.
 
 ### Sprint 1
 
