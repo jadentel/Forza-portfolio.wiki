@@ -56,7 +56,7 @@ For more detail on the second sprint go to [Sprint 2](sprint-2)
 
 ### Sprint 3
 
-We did not use Knaban board for the third sprint since it was easter break and we did not fully formalize the task allocation.
+We did not use Kanban board for the third sprint since it was easter break and we did not fully formalize the task allocation.
 
 ### Sprint 4
 
