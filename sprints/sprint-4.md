@@ -2,7 +2,7 @@
 
 ## Minutes
 
--[minutes10](minutes10)
+- [minutes10](minutes10)
 
 ## Intro
 
