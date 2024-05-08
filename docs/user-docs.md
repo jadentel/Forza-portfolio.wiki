@@ -10,7 +10,7 @@ Welcome to our application! This user guide will walk you through the features a
 
 - Upon entering the website, users are greeted by the landing page.
 
-[[userDocImg/landing-page-1.png]]
+[[/userDocImg/landing-page-1.png]]
 
 - As users scroll through, they will learn more about the application's features.
 [[userDocImg/landing-page-2.png]]
