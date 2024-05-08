@@ -1,14 +1,16 @@
 # Testing Introduction
 
-Testing is an integral part of our development process, ensuring the quality and robustness of our software. This documentation details our approach to testing the backend components of our application api using pytest. We will cover the tools, setup procedures, and the methodologies we employ to maintain high standards of code. We practise Test Driven Developement in this project to ensure that we know what our API are suppose to return.
+## Introduction
 
-## Testing Frameworks
+Testing is a fundamental aspect of our development process, essential for guaranteeing the quality and robustness of our software. This documentation provides an insight into our testing methodologies, focusing on both backend component testing and the accessibility of our application. For backend testing, we employ pytest to rigorously evaluate our API functionalities. Moreover, Test Driven Development (TDD) is a core practice within our project, ensuring that we have a clear understanding of the expected outcomes of our APIs. As for accessibility testing, we utilize the WAVE accessibility evaluation tool to verify adherence to WCAG guidelines, ensuring that every webpage meets the standards of accessibility.
+
+## Pytest Testing Frameworks
 
 ### Pytest
 
 We have chosen pytest for testing due to its simplicity and scalability, which make it an excellent choice for both small and large projects. Pytest allows us to write concise and maintainable tests for both our backend services and frontend interfaces.
 
-## Testing Setup
+### Testing Setup
 
 Pytest should already be installed from the docker container however it could be manually installed if you are in your individual local python environment with the following command:
 
@@ -16,7 +18,7 @@ Pytest should already be installed from the docker container however it could be
 pip install pytest
 ```
 
-## Testing Configuration
+### Testing Configuration
 
 To ensure the database is properly setup initially make sure app.db is deleted and run the following command:
 
@@ -27,7 +29,7 @@ flask db migrate -m "initialize database"
 flask db upgrade
 ```
 
-## Testing Evidence
+### Testing Evidence
 
 Our tests are organized under the tests directory located in (server/app/tests/api). This directory is subdivided into api test containing specific tests to their api calls. We have a testing database that contains data that is required for testing purposes located in data.py. We have made tests for all the api required in the project.
 
@@ -40,7 +42,7 @@ Our tests are organized under the tests directory located in (server/app/tests/a
 
 Pytest will execute all the test written in the scripts and make an appropriate API call and compare the returned result with the API Specification. The API Specification were written first and the tests are built upon it to ensure a clear return output depending on the scenario
 
-## Running the test evidence
+### Running the test evidence
 
 Once the db is up and running, we can run all test with the following command in the server directory"
 **Windows/Mac/Linux**
@@ -58,9 +60,19 @@ Here is what the testing should return if all tests passed.
 
 [[testing-proof.png]]
 
-## Troubleshooting
+### Troubleshooting
 
 **Common Issues**
 
 - Dependency errors: Ensure all dependencies are installed as per the projects requirements
 - Enviroment misconfiguration: Ensure that a python enviroment consist of all enviroment variables and are set correctly as descirbed in the configuration section.
+
+## WAVE Testing
+
+### WAVE 
+
+"WAVE® is a suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities. WAVE can identify many accessibility and Web Content Accessibility Guideline (WCAG) errors, but also facilitates human evaluation of web content." (WAVE, 2024).
+
+### Testing Setup
+
+In order to test 
