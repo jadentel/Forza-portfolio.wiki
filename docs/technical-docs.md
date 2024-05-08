@@ -1,38 +1,3 @@
-# Task List
-This list is of all the api endpoints that need to be implemented:
-- [x] User API TESTED
-	- [x] User ID
-	- [x] User Info
-	- [x] Update User Info
-	- [x] User Friend Request
-	- [x] User Friend Accept
-	- [x] User Friend Remove
-	- [x] User Friend Reject Request
-- [x] Subscription API TESTED
-	- [x] Subscribe
-	- [x] Unsubscribe
-        - [ ] Stripe
-- [x] Authentication API TESTED
-	- [x] Login
-	- [x] Register
-	- [x] Session
-        - [x] Log out
-- [x] Activity API 
-	- [x] Get Activities
-    - [ ] Get Feed
-	- [x] Get Single Activity
-	- [x] Get GPX String
-	- [x] Get GPX String
-	- [x] Upload GPX
-- [x] Plan API TESTED
-	- [x] Create Plan
-	- [x] Remove Plan
-	- [x] List Plan IDs
-	- [x] Get Plan
-- [x] Admin API TESTED
-	- [x] Get user data
-	- [x] Get fininancial Data
-
 # Technical Documentation
 
 - [Contributing Guide](contributing)
@@ -51,18 +16,16 @@ This will start the application and you can access it on `http://localhost:3000`
 
 Furthermore, in case you want to run only the backend or frontend you can run the following commands
 ```bash
-docker-compose up flask-api
+docker-compose up backend-dev
 
-docker-compose up nextjs-app
+docker-compose up frontend
 ```
 
 ## Fronted (React/Next.js)
 
 It is REALLY important for state changing requests (log in, upload route) forms to include the hidden 'csrf_token'
-All of the server actions will validate it, using schemas from zod library (in the very near future)
+All of the server actions will validate it, using schemas from zod library
 
-The api spec is currently WIP...
-	
 ## API Documentation
 ### Quick Links to the API
 - [User API](#user-api)
