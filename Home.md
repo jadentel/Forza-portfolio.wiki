@@ -7,7 +7,6 @@ Welcome to the official wiki, your comprehensive guide to understanding and navi
 - [Backlog Check](#backlog-check)
 - [Sprints Documentation](#sprints)
 - [Project Board/Kanban Chart](#project-gantt-chartkanban-chart)
-- [How To Contribute](#how-to-contribute)
 - [User Documentation](#user-documentation)
 - [Technical Documentation](#technical-documentation)
 - [Testing Plan and Evidence](#testing-plan-and-evidence)
@@ -53,20 +52,11 @@ Get a glimpse of our project's workflow and current status with our interactive 
 
 - [View Project Gantt Chart/Kanban Chart](project-board)
 
-## How to Contribute
-
-We have the following guides to help contributions to the project:
-
-- [Testing](testing)
-- [Running the Application](technical-docs#Running-the-application)
-
 ## User Documentation
 
 Whether you're a new user or need a refresher, our user documentation has everything you need to know about using our project.
 
-- [Getting Started](user-docs#getting-started)
-- [User Guide](user-docs#user-guide)
-- [FAQs](user-docs#faqs)
+- [User Documentation](user-docs)
 
 ## Technical Documentation
 
@@ -79,9 +69,8 @@ For those interested in the technical underpinnings of our project, this section
 
 Quality assurance is key to our project's success. Here, find detailed information on our testing strategies, plans, and the evidence of our testing procedures.
 
-- [Testing Frameworks](testing#Testing-Frameworks)
-- [Testing Plan](testing#Testing-Plan)
-- [Test Reports and Evidence](testing#Testing-Evidence)
+- [Testing](testing)
+
 
 ## UML Diagrams
 
