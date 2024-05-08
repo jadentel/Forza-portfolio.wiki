@@ -1,7 +1,5 @@
 # Technical Documentation
 
-- [Contributing Guide](contributing)
-
 > :warning: **Warning!** Ensure to read the following security documentation before continuing. [Security](#security)
 
   
