@@ -71,7 +71,6 @@ Quality assurance is key to our project's success. Here, find detailed informati
 
 - [Testing](testing)
 
-
 ## UML Diagrams
 
 Although we are currently using an Agile Development approach to the project and the structure of our website or use case diagram can change, below is a link to our current and past UML diagrams.
@@ -114,19 +113,19 @@ Explore the visual aspect of our project through our UI designs. This section sh
 
 Given our target audience being familiar with Strava we decided to base our low fidelity designs of strava. The low fidelity designs can be seen here:
 
--[Low Fidelity Designs](low-fidelity)
+- [Low Fidelity Designs](low-fidelity)
 
 We then decided to create another survey to see if our users liked the general structure of the design. We also asked them about other secondary structures of the website such as the prefered color scheme. This can be seen here;
 
--[Low Fidelity Survey](form2)
+- [Low Fidelity Survey](form2)
 
 From the survey results we then decided to move onto producing high fidelity designs which would be used to even further picture what the website would look like.
 
--[High Fidelity Design](high-fidelity)
+- [High Fidelity Design](high-fidelity)
 
 Finally, after producing the high fidelity designs and brainstorming as a group. We then decided to moving onto the final designs of what our website would ook like in differet pages and waht the general theme of the website would be like. The designs can be viewed below.
 
--[Final Designs](final-designs)
+- [Final Designs](final-designs)
 
 ## Belbin Analysis
 
