@@ -58,7 +58,7 @@ However we have a bash script that is able to run the test inside the docker con
 
 Here is what the testing should return if all tests passed.
 
-[[testing-proof.png]]
+[[testing/testing-proof.png]]
 
 ### Troubleshooting
 
@@ -75,4 +75,16 @@ Here is what the testing should return if all tests passed.
 
 ### Testing Setup
 
-In order to test 
+To assess the accessibility of our website, we utilized the WAVE chrome extension, conducting thorough manual checks on each webpage.
+
+[[testing/wave-testing.png]]
+
+The WAVE extension provides a user-friendly interface for analyzing the HTML of the webpage, scanning for accessibility compliance to ensure inclusively for all users.
+
+### Testing Evidence
+
+It's worth noting that while WAVE is a valuable tool, it may occasionally yield false positives, indicating accessibility issues that don't actually exist.
+
+[[testing/testing-proof-2.png]]
+
+In the example above, WAVE flags accessibility errors such as missing labels for input fields or empty buttons and links. However, upon closer inspection, these errors appear to be inaccuracies. For instance, the input text box flagged for a missing label actually contains the label inside the text box. Similarly, the labels for select buttons are positioned correctly above them, yet WAVE fails to recognize them.
