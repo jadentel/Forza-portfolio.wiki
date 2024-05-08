@@ -14,7 +14,10 @@ During the initial stages of the development of the application, we applied Belb
 # Self Analysis
 
 ## CH chair  
-- [ ] Italo put yours here
+### Italo
+I found myself in a very comfortable position as the chair of the group. Through my organisation skills  I was able to effectively divide the main goals into smaller tasks. This allowed the team to perform at their very best while always having the main goal in mind. As time in the group project went on I got to know the team members better and was able to assign tasks to each member based on their strengths. This allowed the team to work more efficiently and effectively, contributing to the overall success of the project.
+	
+One of the big challenges was to keep the scope of the project small and manageable. In many cases the team wanted to add more features to the project, but I had to keep the main goal in mind and make sure that the project was completed on time. This was a challenge as I had to balance the team's enthusiasm with the project's scope, but I believe that I was able to do this effectively.
 
 ## TW team worker
 ### Oliver
