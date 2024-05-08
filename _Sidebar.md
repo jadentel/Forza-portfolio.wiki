@@ -12,7 +12,7 @@
 
 [UML Diagrams](uml-design)
 
-[Beblin Analysis](beblin-analysis)
+[Beblin Analysis](belbin-analysis)
 
 [Strava Research](strava-analysis)
 
