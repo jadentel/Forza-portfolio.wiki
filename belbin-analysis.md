@@ -29,10 +29,11 @@ Furthermore, this went hand in hand with the weakness of the team worker, in reg
 
 ## RI resource Investigator
 ### Mustafa
+I found out that Research Investigator was the best role for me as I found myself pushing the team to try new and more ambitious goals, being one of the more experienced programmers on the team. However, at times I found myself being too optimistic with the scope of the project, and under-estimated how long some tasks would take. I did research into Next.js and proposed that we should switch to it instead of using Flask for both frontend and backend, where I showed the team how we might architect the solution.
 
 ## CF completer/finisher
 ### Isaac
-From this role my main focus was ensuring prototypes from sprint were put together on time and completing task that is pivotal during the final stages of the project. I ensure the code written were robust and free from erros on the backend side of things. I discovered that my strenghts in my commitment to finishing task as the project goes on.
+From this role my main focus was ensuring prototypes from sprint were put together on time and completing task that is pivotal during the final stages of the project. I ensure the code written were robust and free from errors on the backend side of things. I discovered that my strengths in my commitment to finishing task as the project goes on.
 
 However i have also identified some weaknesses which includes challenges in team collaboration where constant feedback and iterative changes are the norm. Due to my role as the finisher i may have been engage with less interest during the initial phases.
 
